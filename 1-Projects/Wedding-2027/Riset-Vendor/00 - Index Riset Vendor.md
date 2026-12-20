@@ -108,7 +108,7 @@ Ini bagian yang **paling relevan** untuk kita.
 | [[Zhalova - All In Gedung 2027\|Zhalova]] Emerald | Rp 78.499.000 | ? | — | ❌ | ❌ | Emerald (±14 m) | 5 personil |
 | [[Aurora Spekta - Guide Price 2026\|Aurora]] Tulip | Rp 90.000.000 | ? | — | ❌ | ❌ | 14 m | 6–8 crew |
 | [[Omira Planner - Price Guide 2026\|OMIRA]] ZIVÄH | Rp 99.000.000 | 500 | Rp 198.000 | ❌ | ❌ | 14 m | 5 crew |
-| [[Zhalova - One Stop Wedding 2027\|Zhalova]] LYDIA | Rp 106.000.000 | 600 | **Rp 176.700** | ✅ | ? | Standart | 5 crew |
+| [[Zhalova - One Stop Wedding 2027\|Zhalova]] LYDIA | Rp 106.000.000 | 600 | **Rp 176.700** | ✅ | ✅ | Standart | 5 crew |
 | [[Aurora Spekta - Guide Price 2026\|Aurora]] Peony | Rp 125.000.000 | ? | — | ❌ | ❌ | 16 m custom | 8 crew |
 | [[Zhalova - One Stop Wedding 2027\|Zhalova]] KINAN | Rp 134.000.000 | 1.000 | **Rp 134.000** | ✅ | ? | Standart | 5 crew |
 | [[Platinum Wedding - Price List 2026\|Platinum]] Silver | Rp 138.000.000 | 1.000 | **Rp 138.000** | ✅ | ❌ | 8–12 m | 7 |
@@ -196,6 +196,7 @@ Ini bagian yang **paling relevan** untuk kita.
 | **WO** | [[Omira Planner - Price Guide 2026\|OMIRA]] 500 pax | Rp 4,5 jt | Termurah, bisa nego jadi 8 jam |
 | **WO + Planner** | [[Omira Planner - Price Guide 2026\|OMIRA]] Planner+WO | Rp 8,5 jt | Dapat planner; +Rp 3,5 jt dari alokasi WO |
 | **Dekorasi saja** | [[Haddin Decoration - Pricelist Gedung\|Haddin]] Bugenvil | Rp 22 jt | Paling murah, DP cuma Rp 1 jt |
+| **All-in + gedung + katering** | [[Zhalova - One Stop Wedding 2027\|Zhalova]] **LYDIA** | Rp 106 jt | **9 pos baseline termasuk gedung** (venue 14 + dekor 16 + catering 600 porsi 30 + MUA 5 + busana 7 + ent 2,5 + dok 7 + MC 1,5 + WO 5 = Rp 88 jt). Total dgn pos tambahan = **Rp 138,8 jt → kurang Rp 0,8 jt** |
 | **All-in cadangan** | [[Omira Planner - Price Guide 2026\|OMIRA]] RUÄH | Rp 68 jt | MUA bebas pilih, doc 6 jam |
 | ~~Lamaran~~ | ~~Zhalova Lamaran 1~~ | ~~Rp 3,5 jt~~ | ❌ **gugur** — lamaran sekarang 10–15 orang, **tanpa dekorasi** |
 

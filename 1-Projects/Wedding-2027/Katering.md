@@ -11,6 +11,9 @@ porsi_rekomendasi: 280
 > **300 kepala = 300 porsi.** Tidak dikali 2. Yang wajar dipotong cuma **10–15%** karena tamu tidak hadir → **order 280 porsi**.
 > Biaya 280 porsi × Rp 100 rb = **Rp 28 jt**.
 
+> [!success] Keputusan 17 Des 2026: catering **tetap 600 porsi** (Rp 30 jt)
+> Opsi 280–300 porsi ditutup. Souvenir dihitung **450 pax** (Rp 4,5 jt). Lihat [[Budget]].
+
 > [!warning] Baseline 17 Des 2026 memakai asumsi lain
 > [[Budget-Awal-Sebelum-Pilih-Vendor]] mengalokasikan **600 porsi × Rp 50.000 = Rp 30 jt** (asumsi 300 **undangan** ≈ 600 tamu, harga Paket C [[Zhalova - One Stop Wedding 2027|katering Zhalova]]).
 > Dua model ini **belum dipertemukan** — dan selisihnya Rp 15 jt, pos terbesar di seluruh budget.

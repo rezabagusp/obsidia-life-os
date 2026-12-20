@@ -14,7 +14,7 @@ diakses: 2026-12-12
 # 🎪 Zhalova — One Stop Wedding 2027
 
 > [!abstract] Ringkas
-> Tiga paket **semua-dalam-satu**: gedung + dekorasi + MUA + attire + entertainment + dokumentasi + **katering** + MC/WO. Harga dari **Rp 106 jt (600 pax)** sampai **Rp 148 jt (1000 pax)**.
+> Tiga paket **semua-dalam-satu**: **gedung (sudah termasuk)** + dekorasi + MUA + attire + entertainment + dokumentasi + **katering** + MC/WO. Harga dari **Rp 106 jt (600 pax)** sampai **Rp 148 jt (1000 pax)**.
 > Ini **satu-satunya** brosur di folder yang kateringnya sudah termasuk — jadi paling gampang dibandingkan per-pax.
 > ⚠️ **Ketiga paket dimulai dari 600 pax.** Kita cuma 300 kepala → semua paket di halaman ini **kelebihan kapasitas**; yang kita butuhkan adalah versi custom-nya.
 
@@ -55,8 +55,9 @@ Sama dengan [[Zhalova - All In Gedung 2027]]:
 - **Gedung Besar**
 - Daftar gedung **dikirim terpisah via WA** ("List Gedung terlampir by WA")
 
-> [!danger] Belum jelas
-> Gedung apa, di mana, kapasitas berapa, dan apakah harga sewa gedung sudah termasuk dalam Rp 106–148 jt. **Ini pertanyaan nomor satu.** Kalau gedung belum termasuk, harga sebenarnya jauh lebih tinggi.
+> [!check] **Sewa gedung SUDAH TERMASUK** — dikonfirmasi 17 Des 2026
+> Harga Rp 106–148 jt sudah mencakup sewa gedung, bukan cuma "paket untuk gedung besar".
+> Yang masih perlu ditanyakan: **gedung mana saja** yang masuk daftar, di kota mana, dan kapasitasnya.
 
 ### 🌸 Dekorasi (Standart by Zhalova)
 
@@ -251,26 +252,54 @@ Daftar add-on **identik** dengan [[Zhalova - All In Gedung 2027#➕ Daftar Harga
 
 ## ⚖️ Relevansi ke Rencana Kita (300 pax)
 
-**Masalah utama: semua paket mulai 600 pax.** Untuk 300 kepala, kita butuh **custom di kisaran setengah harga** — atau paket LYDIA dengan pax dipotong.
+**Yang dicover LYDIA = 9 pos utama baseline, termasuk gedung.**
 
-**Simulasi kalau LYDIA dipotong ke 300 pax** (asumsi linear, **bukan penawaran resmi**):
+| Pos baseline | Alokasi |
+|---|---:|
+| Venue / gedung | Rp 14.000.000 |
+| Dekorasi | Rp 16.000.000 |
+| Catering (600 porsi — sama dengan asumsi baseline) | Rp 30.000.000 |
+| MUA | Rp 5.000.000 |
+| Busana | Rp 7.000.000 |
+| Entertainment | Rp 2.500.000 |
+| Dokumentasi | Rp 7.000.000 |
+| MC | Rp 1.500.000 |
+| WO | Rp 5.000.000 |
+| **Total pos yang dicover** | **Rp 88.000.000** |
 
-| Komponen | LYDIA 600 pax | Skala ke 300 pax |
-|---|---|---|
-| Harga paket | Rp 106.000.000 | ±Rp 70–80 jt (asumsi, dekor & gedung tidak ikut turun penuh) |
-| Total | — | **±Rp 70–80 jt** |
+**LYDIA Rp 106 jt vs alokasi baseline Rp 88 jt → +Rp 18 jt (20% lebih mahal).**
 
-Bandingkan dengan baseline [[Budget]]: venue 14 + dekorasi 16 + catering 30 + MUA 5 + busana 7 + entertainment 2,5 + dokumentasi 7 + MC 1,5 + WO 5 = **Rp 88 jt** (pos utama). Jadi **custom 300 pax di Rp 70–80 jt masih masuk**, asal gedung sudah termasuk dan porsi katering dikonfirmasi.
+### Hitungan terhadap baseline Rp 138 jt
+
+| Skenario | Belanja | vs 138 jt |
+|---|---:|---:|
+| 9 pos baseline dibeli terpisah | Rp 88,0 jt + pos tambahan 32,8 = Rp 120,8 jt | sisa buffer Rp 17,2 jt |
+| **LYDIA 106 jt** (gedung termasuk) + pos tambahan 32,8 | **Rp 138,8 jt** | 🔴 **−Rp 0,8 jt** |
+| LYDIA + pos tambahan 32,8, kalau **photobooth Rp 2 jt** sudah termasuk mesin | **Rp 136,8 jt** | ✅ **+Rp 1,2 jt** |
+| LYDIA + pos tambahan + 4 pos di luar baseline (MCU 3 · prenup 3,5 · prewedding 5 · konsumsi crew 1,05 = **12,55**) | Rp 151,35 jt | 🔴 −Rp 13,35 jt |
+
+> [!important] Karenanya
+> **LYDIA 106 jt hampir persis di plafon** (kurang Rp 0,8 jt) — tapi hanya kalau 4 pos di luar baseline (MCU, prenup, prewedding, konsumsi crew) diabaikan, atau dipotong dari pos lain. Kalau keempatnya dihitung, kurang **Rp 13,35 jt**.
+> Catatan: di baseline catering memang **600 porsi**, jadi isi LYDIA yang 600 pax **cocok** dengan asumsi baseline (walau [[Log-Keputusan]] #4 sudah fix 300 kepala — itu masih perlu diputuskan).
+
+### Kalau paket di-skala ke 300 pax — **sudah ditutup**
+
+> [!note] 17 Des 2026: **catering tetap 600 porsi**
+> Asumsi "skala ke 300 pax" (estimasi Rp 70–80 jt) **tidak berlaku lagi** — porsi 600 dipertahankan ([[Log-Keputusan]] #15).
+> Konsekuensinya: LYDIA Rp 106 jt **cocok** dengan asumsi catering baseline (600 porsi), jadi tidak ada penghematan dari sisi porsi. Yang tersisa: **nego harga total paket**.
+>
+> Hitungan lengkap + target harga nego ada di [[Skenario-Zhalova-LYDIA]].
 
 > [!check] Yang bikin paket ini menarik
 > - **Katering termasuk** → satu kontrak, satu PIC, tidak ada saling tunjuk antar vendor
 > - **2x ganti busana** (kebaya + gaun premium) — banyak paket lain hanya 1x
-> - **Gedung termasuk** (kalau benar) → menghapus pos Venue Rp 14 jt di baseline [[Budget]]
+> - **Gedung termasuk** ✅ (dikonfirmasi 17 Des 2026) → menghapus pos Venue Rp 14 jt di baseline [[Budget]]
 > - Dekorasi Standart sudah lengkap: gazebo, mini garden, 8 standing flowers, karpet jalan, welcome gate, photobooth
 
 > [!warning] Yang harus dikonfirmasi
-> - Gedungnya di mana & sudah termasuk atau belum
-> - Harga untuk 300 pax
+> - Gedungnya di mana (daftar gedung) & kapasitasnya
+> - Photobooth: mesin foto atau cuma backdrop? (kalau mesin, pos Rp 2 jt di baseline ikut tertutup)
+> - Harga nego: bisa turun ke Rp 88–92 jt untuk isi yang sama?
 > - Beda riil KINAN vs RAYA
 > - Kualitas katering — **wajib test food**
 > - 1 MC + 5 crew WO untuk 300 tamu: cukup? (Omira pakai 5 crew untuk 500 pax, jadi wajar)
@@ -280,8 +309,8 @@ Bandingkan dengan baseline [[Budget]]: venue 14 + dekorasi 16 + catering 30 + MU
 
 ## 📞 Pertanyaan Wajib
 
-- [ ] **Gedung apa & di mana? Sudah termasuk di harga?** Minta daftar gedungnya
-- [ ] **Harga untuk 300 pax** berapa?
+- [ ] **Gedung mana saja** yang masuk paket + kapasitasnya? (sewa sudah termasuk ✅)
+- [ ] Harga bisa turun ke **Rp 88–92 jt** untuk isi yang sama? (target nego di [[Skenario-Zhalova-LYDIA]])
 - [ ] **Beda KINAN vs RAYA** persisnya apa?
 - [ ] Katering: boleh test food? Berapa porsi per tamu (gram)?
 - [ ] Dokumentasi: berapa fotografer & videografer? File mentah dapat?
