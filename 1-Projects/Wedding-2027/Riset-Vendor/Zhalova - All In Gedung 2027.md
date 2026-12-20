@@ -290,9 +290,9 @@ Yang bisa dibandingkan dari harga add-on (lihat tabel di bawah): pelaminan dihit
 | Katering 300 pax × Rp 50 rb (Paket C) | Rp 15.000.000 |
 | Catering set gedung kecil/medium | Rp 4.500.000 |
 | **Subtotal** | **Rp 98.000.000** |
-| Sisa dari plafon Rp 120 jt (venue, cincin, mahar, seserahan, prewedding, dll) | Rp 22.000.000 |
+| Sisa dari plafon Rp 138 jt (venue, cincin, mahar, seserahan, prewedding, dll) | Rp 40.000.000 |
 
-→ Angka ini **melebihi** alokasi di [[Budget]] (dekorasi 7,56 + katering 28 + dokumentasi 6,3 + busana 5,04 + WO 8 + hiburan 3,15 = **Rp 58 jt**). Artinya paket all-in ini masuk **hanya kalau** kita menaikkan plafon atau memangkas pos lain. Bandingkan dengan opsi **à la carte** lebih dulu.
+→ Bandingkan: alokasi baseline untuk dekorasi + MUA/busana + dokumentasi + MC + entertainment + WO = **Rp 44 jt**. Paket ini Rp 98 jt termasuk katering + set gedung (Rp 19,5 jt), jadi blok yang setara = **Rp 78,5 jt** → **Rp 34,5 jt lebih mahal** dari alokasi baseline. Masuk ke plafon Rp 138 jt, tapi menghabiskan hampir seluruh sisa; opsi **à la carte** tetap lebih hemat.
 
 ---
 

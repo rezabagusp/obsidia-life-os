@@ -9,7 +9,19 @@ porsi_rekomendasi: 280
 
 > [!tip] Jawaban singkat
 > **300 kepala = 300 porsi.** Tidak dikali 2. Yang wajar dipotong cuma **10–15%** karena tamu tidak hadir → **order 280 porsi**.
-> Biaya 280 porsi × Rp 100 rb = **Rp 28 jt**. Itu angka yang sudah dipakai di [[Budget]].
+> Biaya 280 porsi × Rp 100 rb = **Rp 28 jt**.
+
+> [!warning] Baseline 17 Des 2026 memakai asumsi lain
+> [[Budget-Awal-Sebelum-Pilih-Vendor]] mengalokasikan **600 porsi × Rp 50.000 = Rp 30 jt** (asumsi 300 **undangan** ≈ 600 tamu, harga Paket C [[Zhalova - One Stop Wedding 2027|katering Zhalova]]).
+> Dua model ini **belum dipertemukan** — dan selisihnya Rp 15 jt, pos terbesar di seluruh budget.
+>
+> | Dasar | Porsi | Harga | Biaya |
+> |---|---:|---:|---:|
+> | Baseline | 600 | Rp 50.000 | **Rp 30 jt** |
+> | Halaman ini | 280 | Rp 100.000 | **Rp 28 jt** |
+> | Halaman ini + harga Zhalova | 280–300 | Rp 50.000 | **Rp 14–15 jt** |
+>
+> Yang perlu dipastikan cuma dua: **(1) 300 itu undangan atau kepala?** dan **(2) harga Rp 50 rb/porsi itu benar untuk menu apa** (wajib test food). Kalau 300 kepala *dan* harga Rp 50 rb benar, catering turun ke Rp 15 jt dan buffer baseline naik Rp 15 jt.
 
 ---
 
@@ -71,7 +83,7 @@ Rumus praktisi: **porsi = tamu hadir + buffer 5–10%**. Bukan 80% dari total, k
 | **Rp 100.000** | **Rp 28,0 jt** | **Rp 30,0 jt** |
 | Rp 120.000 | Rp 33,6 jt | Rp 36,0 jt |
 
-Alokasi di [[Budget]]: **Rp 28 jt** (280 pax @ Rp 100 rb). Kalau pakai Rp 75 rb, sisa Rp 7 jt masuk buffer.
+Alokasi di baseline [[Budget]]: **Rp 30 jt** (600 porsi @ Rp 50 rb). Kalau pakai 280–300 porsi @ Rp 50 rb, biaya **Rp 14–15 jt** dan **Rp 15–16 jt** masuk buffer — lihat kotak peringatan di atas.
 
 **Harga catering sangat tergantung kota.** Serang biasanya 15–30% lebih murah dari Jakarta untuk menu setara. Karena kota belum diputuskan ([[Konsep]]), jangan kunci harga sebelum kota fix.
 

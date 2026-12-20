@@ -38,7 +38,7 @@ Tujuan: **berhenti ngobrol abstrak**, semua angka dan tanggal jadi konkret.
 - [x] Cincin, seserahan, prewedding **masuk** budget; honeymoon **dari angpao** ✅ 2026-10-01
 - [ ] **Pisahkan dana ke rekening khusus** — jangan campur uang harian 📅 2026-11-05 🔺
 - [ ] **Sisihkan dana hadiah** untuk 2 pernikahan (Apr & Mei) — **di luar** plafon wedding 📅 2026-11-30
-- [ ] **Kejar sisa dana Rp 23 jt** (dari Rp 97 jt → plafon Rp 120 jt); target aman sebelum **DP 19–21 Jan**, lunas sebelum **3 Jul 2027** 📅 2026-11-30 🔺
+- [ ] **Kejar sisa dana Rp 41 jt** (dari Rp 97 jt → plafon Rp 138 jt); target aman sebelum **DP 19–21 Jan**, lunas sebelum **3 Jul 2027** 📅 2026-11-30 🔺
 - [x] Tentukan **target tamu** — **300 kepala total** → **order 300 porsi prasmanan** ✅ 2026-10-01
 - [ ] **Bagi daftar tamu** jadi keluarga / teman / kerja / tetangga — pastikan total tidak lewat 300 📅 2026-11-15 🔺
 - [ ] **Tandai tamu yang juga diundang** ke pernikahan sepupu & adik Reza — mereka hadir 3x dalam 4 bulan 📅 2026-11-18
@@ -46,14 +46,14 @@ Tujuan: **berhenti ngobrol abstrak**, semua angka dan tanggal jadi konkret.
 - [ ] Tentukan **kota** (Serang / Jakarta / Bekasi?) dan **konsep** (gedung indoor / rumah / outdoor) 📅 2026-11-15
 - [ ] Sepakati **lamaran / pertemuan keluarga**: tanggal, resto, skala 20–25 📅 2026-11-07 🔺
 - [ ] Tentukan **format lamaran** — pertemuan keluarga saja, atau sampai tukar cincin? 📅 2026-11-24
-- [ ] **Budget lamaran Rp 3–6 jt** — belum diputuskan: pos terpisah atau diambil dari plafon 📅 2026-11-30
+- [ ] **Budget lamaran Rp 1,5–3 jt** (10–15 orang, tanpa dekorasi) — belum diputuskan: pos terpisah atau diambil dari plafon 📅 2026-12-24
 - [ ] Tentukan **siapa yang bantu** — WO saja (Rp 4–8 jt) atau tambah WP (Rp 15–25 jt)? Lihat [[Budget]] 📅 2026-11-14
 - [ ] Bikin **email + nomor WA khusus wedding** dan **folder Google Drive** 📅 2026-11-26
 - [ ] Buat **daftar 10 kandidat venue** + range harganya 📅 2026-11-21
 - [ ] Buat **daftar kandidat vendor** per kategori 📅 2026-11-30
 
 > [!tip] Fase ini yang paling sering di-skip
-> Plafon **Rp 120 jt** (dana terkumpul Rp 97 jt) dan **300 kepala** sudah fix. Yang berubah dari rencana awal cuma waktu — jangan pakai tambahan 69 hari itu untuk menunda.
+> Plafon **Rp 138 jt** (dana terkumpul Rp 97 jt, kurang Rp 41 jt) dan **300 kepala** sudah fix. Yang berubah dari rencana awal cuma waktu — jangan pakai tambahan 69 hari itu untuk menunda.
 
 ---
 
@@ -93,7 +93,7 @@ Alternatif **Sabtu, 30 Januari 2027** (22 Syaban 1448 H) kalau mau jeda lebih pa
 - [ ] Pesan **konsumsi** / katering rumahan 📅 2027-01-06
 - [ ] ~~Dekor mini / bunga meja~~ — **dibatalkan**, lamaran tanpa dekorasi (12 Des 2026) 📅 2026-12-13
 - [ ] **Ukur ukuran jari Vely** untuk cincin engagement 📅 2026-12-15
-- [ ] **Beli cincin engagement** (Rp 3 jt, sudah masuk [[Budget]]) — jangan tunggu Feb/Apr 🔺 📅 2026-12-22
+- [ ] **Beli cincin engagement** (Rp 4 jt, sudah masuk [[Budget]]) — jangan tunggu Feb/Apr 🔺 📅 2026-12-22
 - [ ] Siapkan **seserahan** untuk lamaran — kalau memang ada 📅 2027-01-09
 - [ ] **Kabari keluarga inti**: tanggal 17 Juli 2027 + minta restu 📅 2027-01-09 🔺
 - [ ] Sebar undangan **WA / lisan** ke keluarga inti 📅 2027-01-09
@@ -119,7 +119,7 @@ Alternatif **Sabtu, 30 Januari 2027** (22 Syaban 1448 H) kalau mau jeda lebih pa
 > Tanpa tiga ini, lamaran cuma makan-makan. Catat hasilnya di [[Log-Keputusan]] di hari yang sama.
 
 > [!check] Sudah diputuskan 12 Des 2026 — **cincin engagement**
-> **Beli cincin engagement terpisah, Rp 3 jt, masuk plafon Rp 120 jt** (lihat [[Budget]]).
+> **Beli cincin engagement terpisah, Rp 4 jt, masuk plafon Rp 138 jt** (lihat [[Budget]]).
 > Cincin kawin sepasang tetap Rp 5 jt dengan jadwal lama (**15 Apr 2027**) — jangan dipakai untuk lamaran.
 >
 > ⚠️ **Konsekuensi jadwal:** kalau cincin engagement mau dipakai/diberikan saat **lamaran 16 Jan 2027**, pembeliannya **tidak boleh menunggu Feb–Apr**. Targetkan beli **akhir Des 2026 – awal Jan 2027**, sebelum tanggal lamaran. Ukuran jari harus diukur dulu (jangan menebak), dan resizing butuh 3–7 hari.

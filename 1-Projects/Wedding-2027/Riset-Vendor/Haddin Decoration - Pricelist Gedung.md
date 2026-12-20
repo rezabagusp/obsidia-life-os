@@ -161,20 +161,21 @@ Sama dengan Blossom, dengan upgrade:
 
 ## ⚖️ Relevansi ke Rencana Kita
 
-Alokasi dekorasi di [[Budget]] = **Rp 7.560.000**. Paket termurah di sini **Rp 22 jt** — **hampir 3x lipat**.
+Alokasi dekorasi di baseline [[Budget]] = **Rp 16.000.000** (naik dari Rp 7,56 jt pada 17 Des 2026). Paket termurah di sini **Rp 22 jt** → masih **kurang Rp 6 jt**.
 
-| Skenario | Harga | Catatan |
+| Skenario | Harga | vs alokasi Rp 16 jt |
 |---|---|---|
-| Bugenvil (10 m) | Rp 22 jt | Masih 2,9x alokasi budget |
-| Blanka (14 m) | Rp 32 jt | 4,2x alokasi budget |
-| Alokasi kita | Rp 7,56 jt | Realistis hanya untuk dekorasi **1 area**, bukan gedung penuh |
+| Bugenvil (10 m) | Rp 22 jt | **+Rp 6 jt** — ditutup dari buffer kalau catering 300 porsi |
+| Blossom (12 m) | Rp 27 jt | +Rp 11 jt |
+| Blanka (14 m) | Rp 32 jt | +Rp 16 jt |
+| Dragon (14 m + 2 pohon) | Rp 37 jt | +Rp 21 jt |
 
-**Kesimpulan:** angka Rp 7,56 jt di [[Budget]] **tidak realistis** untuk dekorasi gedung penuh di vendor level ini. Pilihannya:
+**Kesimpulan:** alokasi Rp 16 jt **cukup hanya untuk paket Bugenvil**, dan itu pun harus ditambal Rp 6 jt. Pilihannya:
 
-1. **Naikkan pos dekorasi** ke ±Rp 22–27 jt dan potong pos lain (undangan Rp 3,15 jt, prewedding Rp 5 jt)
-2. **Pakai paket all-in** (Zhalova/OMIRA) yang harga dekorasinya "tersembunyi" di bundling
-3. **Turunkan skala dekorasi** — hanya pelaminan + akad, tanpa gazebo/aisle/standing flower
-4. **Pakai dekorasi keluarga / komunitas** untuk area non-utama
+1. **Ambil Bugenvil Rp 22 jt** dan tutup selisihnya dari buffer (buffer baseline Rp 4,65 jt → tidak cukup; butuh catering turun ke 300 porsi dulu)
+2. **Minta penawaran custom** hanya pelaminan + akad (tanpa gazebo/aisle/standing flower) di bawah Rp 16 jt
+3. **Pakai paket all-in** ([[Haddin Decoration - All In Package Gedung|Haddin Ace]] Rp 56,9 jt / [[Zhalova - All In Gedung 2027|Zhalova]] Rp 66,5 jt) — dekorasi "tersembunyi" di bundling
+4. **Dekorasi keluarga / komunitas** untuk area non-utama
 
 > [!note] Bandingkan dengan OMIRA
 > OMIRA menjual paket all-in dengan dekorasi dari **Haddin** juga, misalnya RUÄH Rp 68 jt yang sudah termasuk MUA (bebas pilih), dokumentasi 6 jam, WO 5 crew, entertainment 5 personil, plus dekorasi 10 m.

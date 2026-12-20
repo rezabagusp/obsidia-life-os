@@ -260,12 +260,12 @@ Daftar add-on **identik** dengan [[Zhalova - All In Gedung 2027#➕ Daftar Harga
 | Harga paket | Rp 106.000.000 | ±Rp 70–80 jt (asumsi, dekor & gedung tidak ikut turun penuh) |
 | Total | — | **±Rp 70–80 jt** |
 
-Bandingkan dengan [[Budget]] kita: alokasi venue + dekorasi + katering + dokumentasi + busana + WO + hiburan = **Rp 67,4 jt**. Jadi **custom 300 pax di Rp 70 jt masih masuk** — asal gedung sudah termasuk.
+Bandingkan dengan baseline [[Budget]]: venue 14 + dekorasi 16 + catering 30 + MUA 5 + busana 7 + entertainment 2,5 + dokumentasi 7 + MC 1,5 + WO 5 = **Rp 88 jt** (pos utama). Jadi **custom 300 pax di Rp 70–80 jt masih masuk**, asal gedung sudah termasuk dan porsi katering dikonfirmasi.
 
 > [!check] Yang bikin paket ini menarik
 > - **Katering termasuk** → satu kontrak, satu PIC, tidak ada saling tunjuk antar vendor
 > - **2x ganti busana** (kebaya + gaun premium) — banyak paket lain hanya 1x
-> - **Gedung termasuk** (kalau benar) → menghapus pos Rp 9,45 jt di [[Budget]]
+> - **Gedung termasuk** (kalau benar) → menghapus pos Venue Rp 14 jt di baseline [[Budget]]
 > - Dekorasi Standart sudah lengkap: gazebo, mini garden, 8 standing flowers, karpet jalan, welcome gate, photobooth
 
 > [!warning] Yang harus dikonfirmasi

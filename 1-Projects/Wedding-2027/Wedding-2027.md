@@ -6,7 +6,7 @@ goal: "Akad & resepsi terselenggara sesuai rencana, budget terkendali, kedua kel
 tanggal_akad: 2027-07-17
 tanggal_resepsi: 2027-07-17
 kota: 
-budget_total: 100000000
+budget_total: 138000000
 estimasi_tamu: 300
 konsep: 
 ---
@@ -37,7 +37,7 @@ Isi ini dulu — semua file lain bergantung ke sini.
 |---|---|---|---|
 | 1 | Tanggal (akad / resepsi) | **Sabtu, 17 Juli 2027** — revisi 28 Okt 2026 (April: adik Reza · Mei: sepupu Vely). Dasar & verifikasi di [[Tanggal-Pernikahan]] | ✅ fix |
 | 2 | Kota / lokasi | **Kandidat: Serang / Jakarta / Bekasi** — belum diputuskan | 🤔 |
-| 3 | Budget total | **Rp 120.000.000** (plafon disetujui 29 Okt 2026). Terkumpul **Rp 97 jt**, kurang Rp 23 jt → lunas sebelum 3 Jul 2027 — termasuk mahar, prenup, MCU, **cincin kawin sepasang + cincin engagement**, **photobooth**, seserahan, prewedding, akad+resepsi 1 hari. Honeymoon dari angpao | ✅ fix |
+| 3 | Budget total | **Rp 138.000.000** (follow baseline [[Budget-Awal-Sebelum-Pilih-Vendor]], 17 Des 2026; naik dari Rp 120 jt). Terkumpul **Rp 97 jt**, kurang **Rp 41 jt** → ±Rp 6,3 jt/bulan sampai 3 Jul 2027. Termasuk mahar, prenup, MCU, **cincin kawin sepasang + engagement ring Rp 4 jt**, **photobooth**, seserahan, prewedding, akad+resepsi 1 hari. Honeymoon dari angpao | ✅ fix |
 | 4 | Estimasi jumlah tamu | **300 kepala — di luar crew** (total ±335 orang di lokasi) → **300 porsi prasmanan + 35 nasi box crew** (lihat [[Tamu]]) | ✅ fix |
 | 5 | Konsep / adat | **Akad adat Sunda · resepsi internasional**, indoor. Orang tua **tidak di pelaminan** (duduk di meja dekat pengantin). Waktu: belum diputuskan | 🤔 |
 | 6 | Venue | — | ⬜ belum |
@@ -59,6 +59,7 @@ Isi ini dulu — semua file lain bergantung ke sini.
 |---|---|
 | [[Timeline-Master]] | ⭐ **Checklist utama** — semua tugas per fase, ada deadline |
 | [[Budget]] | Plafon, alokasi per pos, jadwal bayar (1 halaman) |
+| [[Budget-Awal-Sebelum-Pilih-Vendor]] | **Baseline acuan** — disusun sebelum memilih vendor (17 Des 2026) |
 | [[Katering]] | Hitungan porsi: 300 kepala, no-show, biaya per pax |
 | [[Honeymoon]] | Dipisah dari budget, statusnya nanti |
 | [[Vendors]] | Database vendor + status DP + pelunasan |

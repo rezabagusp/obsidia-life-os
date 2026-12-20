@@ -222,41 +222,30 @@ diakses: 2026-12-12
 > Bandingkan [[Zhalova - All In Gedung 2027|Zhalova Standart Rp 66,5 jt]] — isi setara, **selisih Rp 9,6 jt**.
 > Dan bandingkan [[Zhalova - All In Gedung 2027|Zhalova Emerald Rp 78,5 jt]] — **selisih Rp 21,6 jt** untuk 2–4 meter pelaminan lebih lebar.
 
-### Simulasi total acara 300 pax — **versi koreksi 12 Des 2026**
+### Simulasi terhadap plafon **Rp 138 jt** (baseline 17 Des 2026)
 
-> [!caution] Hitungan pertama saya salah
-> Di revisi awal saya menulis skenario ini "masuk di Rp 116 jt". Itu **keliru**: pos non-acara saya jumlahkan Rp 26 jt padahal tabel [[Budget]] berisi Rp 31 jt, dan **dana darurat Rp 6 jt tidak ikut dihitung**. Angka di bawah adalah versi yang sudah dibereskan dan dicocokkan dengan [[Budget]] per 12 Des 2026 (sudah termasuk cincin engagement + photobooth).
+> [!caution] Riwayat hitungan ini
+> Versi pertama (12 Des) menulis total **Rp 116 jt** dan menyebut "muat" — itu **salah**, ada pos yang belum dijumlah.
+> Versi berikutnya, terhadap plafon lama Rp 120 jt, menunjukkan **Rp 132,3 jt → kurang Rp 12,3 jt**.
+> Sekarang acuannya **[[Budget-Awal-Sebelum-Pilih-Vendor]]** (plafon **Rp 138 jt**). Angka di bawah dihitung ulang memakai pos baseline.
 
-| Pos | Sumber | Nominal |
-|---|---|---|
-| **All-In Gedung Ace** (dekor, MUA, attire, doc, WO, MC, entertainment) | Haddin | **Rp 56.900.000** |
-| Katering 300 pax @ Rp 50 rb (Paket C) | [[Zhalova - One Stop Wedding 2027\|Zhalova catering]] | Rp 15.000.000 |
-| Catering set gedung kecil/medium (300 piring) | Zhalova add-on | Rp 4.500.000 |
-| Venue / gedung | [[Budget]] | Rp 9.450.000 |
-| Undangan + souvenir | [[Budget]] | Rp 3.150.000 |
-| Photobooth 3 jam | [[Budget]] | Rp 2.250.000 |
-| Konsumsi crew 35 box | [[Budget]] | Rp 1.050.000 |
-| **Subtotal acara** | | **Rp 92.300.000** |
-| Mahar · prenup · MCU · admin | [[Budget]] | Rp 15.000.000 |
-| Cincin kawin sepasang · cincin engagement | [[Budget]] | Rp 8.000.000 |
-| Seserahan · prewedding | [[Budget]] | Rp 11.000.000 |
-| **Subtotal non-acara** | | **Rp 34.000.000** |
-| Dana darurat hari H | [[Budget]] | Rp 6.000.000 |
-| **TOTAL** | | **Rp 132.300.000** |
-| **Plafon** | | **Rp 120.000.000** |
-| **Selisih** | | 🔴 **−Rp 12.300.000** |
+**Blok yang digantikan paket Ace** (7 pos baseline): dekorasi 16 + MUA 5 + busana 7 + entertainment 2,5 + dokumentasi 7 + MC 1,5 + WO 5 = **Rp 44.000.000**.
+**Harga Haddin All-In Ace = Rp 56.900.000** → **+Rp 12,9 jt** dari alokasi baseline.
 
-**Jadi jawabannya: TIDAK muat.** Paket Ace + katering Zhalova masih **Rp 12,3 jt di atas plafon**, dan itu sudah tanpa buffer sama sekali.
+| Skenario | Belanja | vs plafon Rp 138 jt |
+|---|---:|---:|
+| Baseline dijalankan apa adanya (beli vendor terpisah) | Rp 133,35 jt | ✅ sisa **Rp 4,65 jt** (buffer) |
+| **Pakai Haddin Ace, catering 600 porsi (Rp 30 jt)** | **Rp 146,25 jt** | 🔴 **−Rp 8,25 jt** |
+| **Pakai Haddin Ace, catering 300 porsi (Rp 15 jt)** | **Rp 131,25 jt** | ✅ sisa **Rp 6,75 jt** |
 
-**Tiga cara menutup Rp 12,3 jt:**
+**Jadi:** paket Ace **muat di plafon Rp 138 jt kalau porsi catering dikonfirmasi 300 kepala** (bukan 600). Kalau tetap 600 porsi, kurang **Rp 8,25 jt**.
 
-| Cara | Nilai | Catatan |
-|---|---|---|
-| Naikkan plafon jadi **Rp 132 jt** | +12,3 jt | Paling jujur. Cicilan naik dari Rp 2,7 jt → ±Rp 3,9 jt/bulan |
-| Potong **prewedding Rp 5 jt** + **seserahan Rp 6 jt** | −11 jt | Prewedding bisa jadi add-on dokumentasi; seserahan wajib nego keluarga |
-| Photobooth dihapus (kalau paket sudah punya) + katering turun ke Paket B | −2,85 jt | Tidak cukup sendiri |
+Cara menutup kalau tetap 600 porsi: potong prewedding Rp 5 jt dianggap sudah termasuk paket? (tidak — Haddin tidak mencakup prewedding), potong seserahan Rp 5 jt, atau minta Ace diturunkan. Bandingkan juga dengan opsi **memakai alokasi baseline** (beli vendor terpisah, total Rp 133,35 jt, buffer Rp 4,65 jt) — lebih hemat Rp 12,9 jt daripada Ace, tapi harus mengurus 6–7 vendor sendiri.
 
-**Kombinasi yang muat (Skenario C):** Ace + katering Paket B (Rp 48 rb) **tanpa photobooth**, **tanpa prewedding**, **seserahan dihapus** → **Rp 118,45 jt**, sisa buffer **Rp 1,55 jt**. Muat, tapi yang dikorbankan tiga pos sekaligus. Baca [[Budget#⚠️ Gap realistis plafon Rp 120 jt|catatan gap di Budget]].
+> [!note] Detail yang belum masuk hitungan
+> - Usher Rp 3 jt & MC Rp 1,5 jt di baseline **bisa jadi sudah termasuk paket Ace** (Ace sudah menyertakan MC akad & resepsi) → kalau begitu hemat Rp 1,5 jt lagi
+> - Photobooth baseline Rp 2 jt tetap perlu (Haddin cuma memberi *backdrop* photobooth, bukan mesin)
+> - "Gedung" di nama paket = **jenis dekorasi**, bukan sewa gedung — venue Rp 14 jt tetap bayar sendiri
 
 **Tapi catat asumsinya:**
 

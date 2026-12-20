@@ -82,7 +82,7 @@ Semua isi Wedding Planner, **plus**:
 - Buku tamu & ballpoint
 
 > [!tip] Untuk kita
-> **Rp 8,5 jt** = persis alokasi WO di [[Budget]] (Rp 8 jt), tapi ini **planner + WO** — jadi dapat perencanaan juga, bukan cuma eksekusi hari H. **Ini penawaran paling seimbang** di folder ini untuk 300 pax.
+> **Rp 8,5 jt** = planner + WO (alokasi baseline: WO Rp 5 jt + MC Rp 1,5 jt = Rp 6,5 jt) → **+Rp 2 jt** dari alokasi, tapi dapat perencanaan penuh, bukan cuma eksekusi hari H. **Ini penawaran paling seimbang** di folder ini untuk 300 pax.
 
 ### 3. Wedding Organizer — On The Day (harga per skala)
 
@@ -272,7 +272,7 @@ Semua isi Wedding Planner, **plus**:
 - **Digital invitation**
 
 > [!tip] Ini paket paling relevan untuk kita
-> **Rp 99 jt**, dekorasi 14 m, MUA **bebas pilih** (bisa nego ke MUA favorit), WO handle 500 pax, plus photobooth & undangan digital. Masih **tanpa katering & venue** — jadi total akhirnya akan di atas Rp 120 jt kalau semua ditambah. Tapi isinya sudah "resepsi lengkap".
+> **Rp 99 jt**, dekorasi 14 m, MUA **bebas pilih** (bisa nego ke MUA favorit), WO handle 500 pax, plus photobooth & undangan digital. Masih **tanpa katering & venue** — jadi total akhirnya di atas plafon Rp 138 jt kalau semua ditambah (blok yang digantikan di baseline = Rp 44 jt; ZIVÄH Rp 99 jt). Tapi isinya sudah "resepsi lengkap".
 
 ---
 
@@ -317,7 +317,7 @@ Semua isi ZIVÄH **plus**:
 > | Haddin | Rp 1 jt | hangus 100% |
 > | **OMIRA** | **Rp 10 jt** | **hangus 100%, semua kondisi** |
 >
-> Rp 10 jt itu **8,3% dari plafon** kita dan **43% dari dana yang belum terkumpul** (Rp 23 jt). Komitmen besar untuk vendor yang baru berdiri 2023.
+> Rp 10 jt itu **7,2% dari plafon** kita (Rp 138 jt) dan **24% dari dana yang belum terkumpul** (Rp 41 jt). Komitmen besar untuk vendor yang baru berdiri 2023.
 
 ---
 
@@ -329,7 +329,7 @@ Semua isi ZIVÄH **plus**:
 | **Planner + WO** | — | **Rp 8,5 jt** | ✅ Persis di budget, dapat planner juga |
 | **Planner saja** | — | Rp 5 jt | ⚠️ WP penuh di [[Budget]] dinilai belum perlu |
 | **All-in (tanpa katering)** | — | Rp 35,5 jt / 68 jt / 99 jt | ⚠️ RUÄH 68 jt menarik, tapi dekor 10 m |
-| **All-in + katering + venue** | — | Rp 168 jt | ❌ 40% di atas plafon |
+| **All-in + katering + venue** | — | Rp 168 jt | ❌ 22% di atas plafon Rp 138 jt |
 
 **Rekomendasi awal:** masuk daftar **shortlist sebagai WO/planner** (Rp 6–8,5 jt), **bukan** sebagai all-in. Alasannya:
 1. Harga WO-nya paling kompetitif & transparan per skala tamu

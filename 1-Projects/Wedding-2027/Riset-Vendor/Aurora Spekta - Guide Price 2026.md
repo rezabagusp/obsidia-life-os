@@ -47,7 +47,7 @@ diakses: 2026-12-12
 | Durasi layanan | **4 jam** | **8 jam** | **8 jam** |
 
 > [!tip] Untuk 300 tamu kita
-> Masuk kolom **200–600 pax = Rp 6 jt, 4–5 crew, 8 jam**. Di [[Budget]] kita alokasikan **Rp 8 jt** untuk WO → **Rp 2 jt lebih murah**, dan itu sudah termasuk attire fitting (yang tidak diberikan paket 50–150 pax).
+> Masuk kolom **200–600 pax = Rp 6 jt, 4–5 crew, 8 jam**. Baseline [[Budget]] mengalokasikan **WO Rp 5 jt** (+ MC Rp 1,5 jt terpisah) → Aurora **+Rp 1 jt** dari alokasi WO, tapi sudah termasuk attire fitting dan 8 jam penuh.
 > Bandingkan [[Omira Planner - Price Guide 2026|OMIRA]]: WO hari H 500 pax = Rp 4,5 jt (5 crew, 6 jam). Lebih murah, tapi durasi 6 jam saja.
 
 ---
@@ -258,23 +258,23 @@ diakses: 2026-12-12
 > *"You can customize your choice of vendor within your budget. We will help you choose the best and turn your wedding dreams come true."*
 > **No minimum price.**
 
-Ini penawaran terbuka — mereka bersedia menyusun paket sesuai budget. Untuk kita (Rp 120 jt total, 300 pax), ini **paling masuk akal** dibanding memaksakan Tulip Rp 90 jt.
+Ini penawaran terbuka — mereka bersedia menyusun paket sesuai budget. Untuk kita (plafon Rp 138 jt, 300 pax), ini **paling masuk akal** dibanding memaksakan Tulip Rp 90 jt.
 
 ---
 
 ## ⚖️ Relevansi ke Rencana Kita
 
-| Pos | Budget kita ([[Budget]]) | Aurora |
+| Pos baseline ([[Budget]]) | Alokasi | Aurora |
 |---|---|---|
-| WO hari H | Rp 8.000.000 | **Rp 6.000.000** (200–600 pax, 4–5 crew, 8 jam) ✅ |
-| Dekorasi | Rp 7.560.000 | Tidak ada harga dekorasi terpisah — hanya bundling all-in |
+| WO hari H | Rp 5.000.000 | **Rp 6.000.000** (200–600 pax, 4–5 crew, 8 jam) → +Rp 1 jt |
+| Dekorasi + MUA + busana + entertainment + dokumentasi + MC + WO | **Rp 44.000.000** | Tulip **Rp 90 jt** (tanpa katering) → **+Rp 46 jt** |
 | All-in | — | Rp 90 jt (Tulip) / Rp 125 jt (Peony) |
 
-**Kalau pakai Tulip Rp 90 jt**, sisa plafon hanya Rp 30 jt untuk: venue, catering, undangan, souvenir, cincin, mahar, seserahan, prewedding, MCU, notaris, dll. **Tidak cukup.** Jadi:
+**Kalau pakai Tulip Rp 90 jt**, sisa plafon Rp 48 jt harus menutup: venue 14, catering 15–30, undangan/souvenir, cincin, mahar, seserahan, prewedding, MCU, notaris, photobooth, usher. **Tidak cukup** — blok non-acara saja sudah Rp 46 jt *sebelum* venue & catering. Jadi:
 
-1. **Opsi A — WO saja Rp 6 jt** (paling realistis). Sisa budget untuk vendor lain. Dekorasi diambil dari vendor lain ([[Haddin Decoration - Pricelist Gedung|Haddin]] Rp 22–37 jt, atau Zhalova).
-2. **Opsi B — Custom package** tanpa minimum. Minta penawaran 300 pax dengan target Rp 60–70 jt all-in.
-3. **Opsi C — Tulip** hanya kalau plafon naik ke ±Rp 150 jt.
+1. **Opsi A — WO saja Rp 6 jt** (paling realistis). Sisa budget untuk vendor lain. Dekorasi diambil terpisah ([[Haddin Decoration - Pricelist Gedung|Haddin]] Rp 22–37 jt, atau Zhalova).
+2. **Opsi B — Custom package** tanpa minimum. Minta penawaran 300 pax dengan target Rp 50–60 jt all-in (setara alokasi baseline Rp 44 jt + margin).
+3. **Opsi C — Tulip** hanya kalau plafon naik ke ±Rp 180 jt — atau kalau blok dekorasi/MUA/doc di baseline memang mau dinaikkan.
 
 > [!question] Yang belum jelas
 > - Tulip/Peony untuk **berapa pax**? (tidak disebut)

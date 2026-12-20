@@ -274,7 +274,7 @@ diakses: 2026-12-12
 
 ## ⚖️ Relevansi ke Rencana Kita
 
-Kita: **300 kepala**, plafon **Rp 120 jt**. Platinum: **1.000 pax**, mulai **Rp 138 jt** (belum gedung).
+Kita: **300 kepala**, plafon **Rp 138 jt**. Platinum: **1.000 pax**, mulai **Rp 138 jt** (belum gedung).
 
 | Paket | Skala | Harga | Kalau dipaksa ke 300 pax |
 |---|---|---|---|

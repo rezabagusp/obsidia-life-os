@@ -23,7 +23,7 @@ status: 🔵 Aktif
 |---|---|---|---|---|---|
 | 1 | 2026-10-01 | Projek wedding dibentuk | Mulai persiapan 7 bulan sebelum target | Berdua | ✅ fix |
 | 2 | 2026-10-01 | **Tanggal: Minggu, 9 Mei 2027** | Hasil perhitungan **BaZi + Islam + Jawa** dari sesi riset sebelumnya → detail di [[Tanggal-Pernikahan]] | Berdua | 🔄 direvisi (#5) |
-| 3 | 2026-10-01 | **Budget: Rp 100.000.000** | Rp 98 jt terkumpul 1 Okt 2026, Rp 2 jt menyusul. Cakupan: mahar, prenup, MCU, cincin, seserahan, prewedding, akad+resepsi 1 hari. **Honeymoon dari angpao.** Rincian di [[Budget]] | Berdua | ✅ fix |
+| 3 | 2026-10-01 | **Budget: Rp 100.000.000** | Rp 98 jt terkumpul 1 Okt 2026, Rp 2 jt menyusul. Cakupan: mahar, prenup, MCU, cincin, seserahan, prewedding, akad+resepsi 1 hari. **Honeymoon dari angpao.** Rincian di [[Budget]] | Berdua | 🔄 direvisi (#11, #14) |
 | 4 | 2026-10-01 | **Target tamu: 300 kepala total** (keluarga + tamu non-keluarga + crew) → **order 300 porsi prasmanan** | 300 kepala, bukan 300 undangan. Porsi = 1:1 untuk keamanan. **Efek: catering hanya Rp 16,5–22,6 jt dari alokasi Rp 28,35 jt → Rp 11,85 jt bebas, honeymoon Thailand jadi masuk budget.** Detail di [[Tamu]] dan [[Budget]] | Berdua | ✅ fix |
 | 5 | 2026-10-28 | **Tanggal direvisi: Sabtu, 17 Juli 2027** | **Bentrok kalender keluarga:** April 2027 adik Reza menikah, Mei 2027 sepupu Vely menikah. Juli tahun paling bersih — 3 bulan setelah April, 2 bulan setelah Mei. Bonus: jauh dari Idul Adha & musim haji, +69 hari persiapan. Verifikasi: weton Sabtu Kliwon (17), 13 Safar 1449 H, BaZi Ding Wei / Ding Wei / Ding You → [[Tanggal-Pernikahan]]. **Budget, target tamu, dan konsep tidak berubah** | Berdua + keluarga | ✅ fix |
 | 6 | 2026-10-28 | **Timeline digeser ke D-262** (dari D-193) | Konsekuensi keputusan #5. Semua deadline di [[Timeline-Master]] dihitung ulang: booking venue 19 Des 2026, dokumen nikah Mar 2027, sebar undangan 2 Jun 2027, pelunasan 3 Jul 2027 | Berdua | ✅ fix |
@@ -31,10 +31,11 @@ status: 🔵 Aktif
 | 8 | 2026-10-28 | **Tidak ada pemeriksaan weton & konsultasi sesepuh.** Fase awal murni berdua; keluarga dilibatkan saat lamaran | Tanggal dipilih karena bentrok kalender keluarga, bukan hitungan. Menambah uji weton = menambah pihak yang bisa membatalkan. Sisa urusan keluarga ditaruh di lamaran Jan 2027 | Berdua | ✅ fix |
 | 9 | 2026-10-29 | **Booking dua langkah**: Desember survey + soft hold (tanpa DP), **DP venue & catering baru 19–21 Jan** setelah lamaran | Ragu membayar DP sebelum keluarga bertemu. Tapi menunggu sampai Januari juga berisiko: 17 Juli Sabtu di musim libur sekolah. Solusi: kunci tanggal tanpa uang (soft hold + price lock tertulis), DP setelah restu. Pengecualian: venue yang slotnya hampir habis diambil di Desember | Berdua | ✅ fix |
 | 10 | 2026-10-29 | **Revisi dari presentasi:** 300 kepala **di luar crew** · lamaran **20–25 orang di resto Serang** · akad **adat Sunda** + resepsi **internasional** · orang tua **tidak di pelaminan** · panitia **WO + WP** · kota kandidat **Serang/JKT/Bekasi** | Hasil edit deck 29 Okt. 300 tanpa crew berarti total ±335 orang di lokasi → prasmanan 300 + 35 nasi box. Adat Sunda hanya di akad, resepsi netral supaya tidak menambah vendor adat | Berdua | ✅ fix (kecuali plafon) · 🔄 lamaran direvisi (#12) |
-| 11 | 2026-10-29 | **Plafon budget dinaikkan ke Rp 120.000.000** (dari Rp 100 jt); dana terkumpul **Rp 97 jt**, kurang **Rp 23 jt** | "Boleh stretch ke 120 juta" — disepakati berdua. Kekurangan dicicil sampai **sebelum pelunasan vendor 3 Jul 2027** (±Rp 2,7 jt/bulan), dengan checkpoint DP venue & catering 19–21 Jan. Blok acara naik Rp 63 → 83 jt | Berdua | ✅ fix |
+| 11 | 2026-10-29 | **Plafon budget dinaikkan ke Rp 120.000.000** (dari Rp 100 jt); dana terkumpul **Rp 97 jt**, kurang **Rp 23 jt** | "Boleh stretch ke 120 juta" — disepakati berdua. Kekurangan dicicil sampai **sebelum pelunasan vendor 3 Jul 2027** (±Rp 2,7 jt/bulan), dengan checkpoint DP venue & catering 19–21 Jan. Blok acara naik Rp 63 → 83 jt | Berdua | ✅ fix · 🔄 direvisi (#14) |
 | 12 | 2026-12-12 | **Lamaran diperkecil: 10–15 orang, tanpa dekorasi** (revisi #7 & #10) · **Budget lamaran turun dari Rp 3–6 jt ke Rp 1,5–3 jt** | Setelah riset vendor, paket dekorasi lamaran termurah Rp 3,5 jt (Zhalova Lamaran 1) — untuk 10–15 orang itu tidak sepadan. Cukup reservasi resto + makeup. Konsekuensi: seluruh opsi paket lamaran/dekorasi gugur, dan sisa budget lamaran bisa dialihkan ke pos acara. Detail di [[00 - Index Riset Vendor]] | Berdua | ✅ fix |
-| 13 | 2026-12-12 | **Plafon Rp 120 jt dinyatakan sudah mencakup: cincin kawin sepasang + 1 cincin engagement + photobooth.** Cincin engagement **Rp 3 jt**, photobooth **Rp 2,25 jt** — total **Rp 5,25 jt**, dana diambil dari **buffer** (Rp 11,3 jt → **Rp 6,05 jt**). Total plafon **tidak berubah** | Ketiganya memang kebutuhan nyata tetapi belum pernah masuk tabel. Cincin kawin Rp 5 jt sudah ada; engagement ditambahkan agar tidak menabrak pos lain di menit terakhir. Photobooth diambil di harga acuan Zhalova (3 jam, cetak) dan **bisa dihapus** kalau paket all-in terpilih sudah termasuk. Konsekuensi yang disadari: buffer tinggal Rp 6,05 jt — **tidak cukup untuk WP maupun dua kejadian sekaligus** | Berdua | ✅ fix |
-| 14 | | | | | |
+| 13 | 2026-12-12 | **Plafon Rp 120 jt dinyatakan sudah mencakup: cincin kawin sepasang + 1 cincin engagement + photobooth.** Cincin engagement **Rp 3 jt**, photobooth **Rp 2,25 jt** — total **Rp 5,25 jt**, dana diambil dari **buffer** (Rp 11,3 jt → **Rp 6,05 jt**). Total plafon **tidak berubah** | Ketiganya memang kebutuhan nyata tetapi belum pernah masuk tabel. Cincin kawin Rp 5 jt sudah ada; engagement ditambahkan agar tidak menabrak pos lain di menit terakhir. Photobooth diambil di harga acuan Zhalova (3 jam, cetak) dan **bisa dihapus** kalau paket all-in terpilih sudah termasuk. Konsekuensi yang disadari: buffer tinggal Rp 6,05 jt — **tidak cukup untuk WP maupun dua kejadian sekaligus** | Berdua | ✅ fix · 🔄 plafon & cincin engagement direvisi (#14) |
+| 14 | 2026-12-17 | **Plafon naik ke Rp 138.000.000.** Acuan resmi = [[Budget-Awal-Sebelum-Pilih-Vendor]] (baseline sebelum pilih vendor). Kekurangan dana jadi **Rp 41 jt** (dari Rp 97 jt terkumpul) → **±Rp 6,3 jt/bulan** sampai 3 Jul 2027. Engagement ring ikut baseline: **Rp 4 jt** (sebelumnya asumsi Rp 3 jt) | Plafon Rp 120 jt terbukti tidak cukup: dekorasi harga pasar Rp 22 jt vs alokasi Rp 7,56 jt, dan paket all-in termurah ([[Haddin Decoration - All In Package Gedung\|Haddin Ace]]) butuh total Rp 132,3 jt. Baseline Rp 138 jt menyelesaikan gap itu **asalkan** porsi catering dikonfirmasi 300 kepala (bukan 600). Catatan: plafon naik tidak menambah uang — target cicilan naik 2,3x | Berdua | ✅ fix |
+| 15 | | | | | |
 
 **Status:** ✅ fix · 🔄 direvisi · 🤔 masih dibahas
 
@@ -47,7 +48,7 @@ Topik yang sering muncul berulang. Isi begitu sudah final, supaya bisa ditunjuk 
 | Tanggal | **Sabtu, 17 Juli 2027** (Sabtu Kliwon · 13 Safar 1449 H) — dasar & riwayat revisi di [[Tanggal-Pernikahan]] | 2026-10-28 |
 | Kota | | |
 | Jumlah tamu | | |
-| Budget | **Rp 100.000.000** (Rp 97 jt terkumpul per Okt 2026; wacana plafon Rp 120 jt belum diputuskan) — termasuk Blok A + cincin/seserahan/prewedding + akad & resepsi 1 hari. Honeymoon dari angpao. [[Budget]] | 2026-10-01 |
+| Budget | **Rp 138.000.000** (Rp 97 jt terkumpul per Okt 2026; kurang Rp 41 jt) — baseline sebelum pilih vendor — termasuk Blok A + cincin/seserahan/prewedding + akad & resepsi 1 hari. Honeymoon dari angpao. [[Budget]] | 2026-10-01 |
 | Adat yang dipakai | | |
 | Ada WO atau tidak | | |
 | Kapan bayar DP venue & catering | **Setelah lamaran** (19–21 Jan 2027); Desember hanya soft hold tanpa DP | 2026-10-29 |
@@ -61,11 +62,11 @@ Belum diputuskan, tapi **butuh** diputuskan. Yang di atas lebih mendesak.
 - [x] ~~Uji weton / konsultasi sesepuh~~ → **tidak dipakai** ✅ 2026-10-28
 - [x] ~~Konfirmasi weton & neptu kedua mempelai~~ → sudah dihitung: Sabtu Legi (14) × Selasa Pahing (12) = 26 → Pesthi — **catatan saja**, bukan syarat ✅ 2026-10-01
 - [ ] Pastikan **tidak ada hajatan keluarga lain** di Juli 2027 📅 2026-11-10
-- [x] ~~Plafon budget~~ → **Rp 120 jt** ✅ 2026-10-29
-- [ ] **Budget lamaran** Rp 3–6 jt: pos terpisah atau dari plafon? 📅 2026-12-06
+- [x] ~~Plafon budget~~ → **Rp 120 jt** ✅ 2026-10-29 → **jadi Rp 138 jt** ✅ 2026-12-17
+- [ ] **Budget lamaran** Rp 1,5–3 jt (10–15 orang, tanpa dekorasi): pos terpisah atau dari plafon? 📅 2026-12-24
 - [ ] Waktu acara: **pagi–siang** atau **sore–malam**? 📅 2026-11-15
-- [ ] Rencana cicilan **Rp 23 jt** — nominal per bulan & sumbernya (tabungan / THR / bonus) 📅 2026-11-15
-- [x] ~~Budget total & sumber dana~~ → Rp 100 jt ✅ 2026-10-01 → **plafon dinaikkan ke Rp 120 jt** ✅ 2026-10-29
+- [ ] Rencana cicilan **Rp 41 jt** — nominal per bulan (±Rp 6,3 jt) & sumbernya (tabungan / THR / bonus) 📅 2026-12-24
+- [x] ~~Budget total & sumber dana~~ → Rp 100 jt ✅ 2026-10-01 → Rp 120 jt ✅ 2026-10-29 → **Rp 138 jt (baseline) ✅ 2026-12-17**
 - [x] ~~Jumlah tamu~~ → **300 kepala** ✅ 2026-10-01
 - [ ] Kota & venue 📅 2026-11-15
 - [ ] Pakai WO atau panitia keluarga 📅 2026-11-14
@@ -128,7 +129,7 @@ Catatan mentah dari obrolan penting — biar tidak lupa konteksnya.
 - **Efek ke jadwal vendor:** survey + soft hold venue di **Desember** (tanpa DP), DP venue & catering **19–21 Jan**, lalu dekorasi/MUA/busana/hiburan/sound **24 Jan–2 Feb**.
 - **Yang harus diputuskan di lamaran:** adat yang dipakai, jumlah tamu final, dan apakah pakai WO — dicatat maksimal H+1. Lihat [[Timeline-Master]].
 - **Risiko:** kalau lamaran sampai **tukar cincin**, cincin lamaran harus dibeli Des 2026 (bukan menunggu jadwal beli cincin 15 Apr 2027).
-  **→ Selesai 12 Des 2026:** diputuskan beli **cincin engagement terpisah Rp 3 jt** (lihat #13). Target beli **akhir Des 2026**, sebelum lamaran. Ukuran jari diukur dulu.
+  **→ Selesai:** diputuskan beli **cincin engagement terpisah** (lihat #13; nominal ikut baseline #14: **Rp 4 jt**). Target beli **akhir Des 2026**, sebelum lamaran. Ukuran jari diukur dulu.
 
 ---
 

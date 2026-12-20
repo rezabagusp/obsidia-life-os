@@ -11,7 +11,7 @@ diakses: 2026-12-12
 > [!abstract] Isi folder ini
 > Rangkuman detail **7 brosur harga vendor** wedding (Semester 1 / 2026–2027) yang terkumpul di `~/Downloads/pl-wo`. Semua vendor berbasis **Serang–Cilegon–Anyer, Banten** — satu area dengan kandidat kota kita di [[Wedding-2027]].
 >
-> Konteks pembanding: **300 kepala** · plafon **Rp 120 jt** · target **Sabtu, 17 Juli 2027** · akad adat Sunda + resepsi internasional · indoor.
+> Konteks pembanding: **300 kepala** · plafon **Rp 138 jt** (baseline 17 Des 2026, [[Budget]]) · target **Sabtu, 17 Juli 2027** · akad adat Sunda + resepsi internasional · indoor.
 > Lihat [[Budget]] dan [[Katering]] untuk angka acuan.
 
 ---
@@ -39,16 +39,17 @@ diakses: 2026-12-12
 > - [[Haddin Decoration - All In Package Gedung|Haddin]] **Ace Rp 56,9 jt** (tanpa katering/venue, tapi isinya lengkap)
 > - Jasa WO murni **Rp 4,5 – 8,5 jt**
 
-> [!warning] 2. Alokasi dekorasi Rp 7,56 jt di [[Budget]] **tidak realistis**
-> Harga pasar dekorasi gedung penuh di area ini **Rp 22–37 jt** (Haddin) — sudah yang termurah dan tanpa MUA/WO/dokumentasi. Selisihnya **Rp 14–30 jt** harus ditutup dari pos lain atau plafon dinaikkan.
+> [!warning] 2. Alokasi dekorasi Rp 16 jt di baseline **di bawah pasar**
+> Harga pasar dekorasi gedung penuh di area ini **Rp 22–37 jt** (Haddin) — sudah yang termurah dan tanpa MUA/WO/dokumentasi. Selisih minimal **Rp 6 jt** harus ditutup dari buffer, atau skalanya diturunkan.
 
-> [!success] 2b. **Haddin All-In Ace (Rp 56,9 jt) = temuan terbaik, tapi tidak muat di plafon**
+> [!success] 2b. **Haddin All-In Ace (Rp 56,9 jt) = temuan terbaik; muat di plafon Rp 138 jt asal catering 300 porsi**
 > Isinya dekor + MUA + attire + **2 fotografer + 1 videographer** + WO 5 crew + MC + entertainment. Kalau dirakit sendiri dari komponen yang sama, totalnya ±Rp 53 jt → **markup paketnya cuma ±Rp 4 jt**. Bandingkan [[Zhalova - All In Gedung 2027|Zhalova Standart Rp 66,5 jt]] untuk isi setara: **selisih Rp 9,6 jt**.
-> **Tapi setelah dihitung ulang penuh** (katering 300 pax + venue + undangan + photobooth + seluruh pos non-acara + dana darurat), totalnya **Rp 132,3 jt** — **Rp 12,3 jt di atas plafon**. Rinciannya di [[Haddin Decoration - All In Package Gedung#Simulasi total acara 300 pax — **versi koreksi 12 Des 2026**|simulasi Haddin]].
+> **Dihitung penuh** (katering 300 pax + venue + undangan + photobooth + seluruh pos non-acara + dana darurat) totalnya **Rp 132,3 jt**. Terhadap plafon lama Rp 120 jt itu kurang Rp 12,3 jt; **terhadap plafon Rp 138 jt sekarang, muat dengan sisa ±Rp 5,7 jt.** Rinciannya di [[Haddin Decoration - All In Package Gedung#Simulasi total acara 300 pax — **versi koreksi 12 Des 2026**|simulasi Haddin]].
 
-> [!warning] 2c. Koreksi: plafon Rp 120 jt sudah **tidak cukup** apa pun pilihannya
-> Angka Rp 7,56 jt untuk dekorasi di [[Budget]] jauh di bawah pasar (termurah **Rp 22 jt**). Ganti saja pos dekorasi ke harga pasar, total langsung jadi **Rp 134,4 jt** — bahkan **tanpa** memakai paket all-in mana pun.
-> Artinya keputusan yang menunggu bukan "vendor mana", tapi **"plafon naik atau pos mana yang dipotong"**. Detail: [[Budget#⚠️ Gap realistis plafon Rp 120 jt|Gap realistis di Budget]].
+> [!note] 2c. Plafon sudah naik ke Rp 138 jt (17 Des) — gap tertutup, asal porsi catering dikonfirmasi
+> Dengan plafon lama Rp 120 jt, riset ini menemukan gap Rp 12–14 jt: dekorasi harga pasar **Rp 22 jt** vs alokasi Rp 7,56 jt, dan paket all-in termurah butuh total Rp 132,3 jt.
+> Sekarang acuannya **[[Budget-Awal-Sebelum-Pilih-Vendor]]** (Rp 138 jt). Gap itu tertutup — **tapi hanya kalau porsi catering dikonfirmasi 300 kepala (Rp 15 jt), bukan 600 porsi (Rp 30 jt)**. Kalau tetap 600 porsi + dekorasi Rp 22 jt, hasilnya minus Rp 1,35 jt.
+> Detail swing-nya: [[Budget#⚠️ Dua angka yang menentukan segalanya|Dua angka yang menentukan di Budget]].
 
 > [!tip] 3. Vendor-vendor ini **saling memakai satu sama lain**
 > Nama MUA, fotografer, dan WO yang sama muncul di 3 brosur berbeda. Artinya:
@@ -81,13 +82,12 @@ Ini bagian yang **paling relevan** untuk kita.
 | **Platinum Rp 6 jt** | 8 jam + 5 crew + **MC gratis** + wedding gift/sign/confetti | "100–300 undangan" ≠ 300 tamu. Scope kerja paling minim (hanya checklist + 2 meeting) |
 | **Aurora Rp 6 jt** | 8 jam, 4–5 crew, sudah termasuk attire fitting | Tidak ada MC |
 | **OMIRA Rp 4,5 jt** | Termurah untuk 5 crew | Hanya 6 jam; overtime Rp 300 rb/crew/2 jam = **Rp 1,5 jt/2 jam** |
-| **OMIRA Rp 8,5 jt** | Dapat **planner** (budget, vendor, moodboard, timeline) + WO | Rp 0,5 jt di atas alokasi [[Budget]] |
+| **OMIRA Rp 8,5 jt** | Dapat **planner** (budget, vendor, moodboard, timeline) + WO | Rp 3,5 jt di atas alokasi WO baseline (Rp 5 jt) |
 
-> [!important] Rekomendasi
-> **Alokasi Rp 8 jt di [[Budget]] sebenarnya bisa membeli lebih dari sekadar WO hari H.**
-> - Kalau mau **aman & lengkap**: OMIRA Planner+WO **Rp 8,5 jt** (butuh tambahan Rp 500 rb, atau nego)
-> - Kalau mau **paling hemat**: OMIRA WO 500 pax **Rp 4,5 jt** → sisa Rp 3,5 jt bisa untuk MC & overtime
-> - Kalau mau **MC ikut termasuk**: Platinum **Rp 6 jt** → sisa Rp 2 jt
+> [!important] Rekomendasi (terhadap baseline 17 Des: WO Rp 5 jt + MC Rp 1,5 jt + Usher Rp 3 jt)
+> - Kalau mau **tepat di alokasi**: OMIRA WO 500 pax **Rp 4,5 jt** (sisa Rp 500 rb) atau Aurora **Rp 6 jt** (butuh +Rp 1 jt, dapat 8 jam + attire fitting)
+> - Kalau mau **MC ikut termasuk**: Platinum **Rp 6 jt** (8 jam + MC) → pos MC Rp 1,5 jt bisa dihapus, jadi efektif cuma +Rp 1 jt
+> - Kalau mau **planner sekaligus**: OMIRA Planner+WO **Rp 8,5 jt** → +Rp 3,5 jt dari alokasi WO; harus diambil dari buffer/pos lain
 > Cek dulu **scope kerja** masing-masing — Platinum hanya 5 poin, OMIRA & Aurora lebih rinci.
 
 ---
@@ -191,10 +191,10 @@ Ini bagian yang **paling relevan** untuk kita.
 
 | Kategori | Kandidat | Harga target | Alasan |
 |---|---|---|---|
-| **All-in (rekomendasi baru)** | [[Haddin Decoration - All In Package Gedung\|Haddin]] **Gedung Ace** | **Rp 56,9 jt** | Isi lengkap dekor+MUA+doc(2 foto/1 video)+WO+MC+entertainment. Hampir sama dengan harga rakit sendiri |
+| **All-in (rekomendasi utama)** | [[Haddin Decoration - All In Package Gedung\|Haddin]] **Gedung Ace** | **Rp 56,9 jt** | Isi lengkap dekor+MUA+doc(2 foto/1 video)+WO+MC+entertainment. Muat di Rp 138 jt **kalau catering 300 porsi** |
 | **WO** | [[Platinum Wedding - Price List 2026\|Platinum]] D-Day 100–300 | Rp 6 jt | 8 jam + MC termasuk |
 | **WO** | [[Omira Planner - Price Guide 2026\|OMIRA]] 500 pax | Rp 4,5 jt | Termurah, bisa nego jadi 8 jam |
-| **WO + Planner** | [[Omira Planner - Price Guide 2026\|OMIRA]] Planner+WO | Rp 8,5 jt | Persis alokasi budget, dapat planner |
+| **WO + Planner** | [[Omira Planner - Price Guide 2026\|OMIRA]] Planner+WO | Rp 8,5 jt | Dapat planner; +Rp 3,5 jt dari alokasi WO |
 | **Dekorasi saja** | [[Haddin Decoration - Pricelist Gedung\|Haddin]] Bugenvil | Rp 22 jt | Paling murah, DP cuma Rp 1 jt |
 | **All-in cadangan** | [[Omira Planner - Price Guide 2026\|OMIRA]] RUÄH | Rp 68 jt | MUA bebas pilih, doc 6 jam |
 | ~~Lamaran~~ | ~~Zhalova Lamaran 1~~ | ~~Rp 3,5 jt~~ | ❌ **gugur** — lamaran sekarang 10–15 orang, **tanpa dekorasi** |
