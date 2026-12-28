@@ -67,14 +67,14 @@ diakses: 2026-12-17
 
 ### Cara angka ini ketemu
 
-| Langkah | Efek |
-|---|---:|
-| Baseline: pos utama 88 + pos tambahan 34,3 + buffer 17,2 | Rp 138,0 jt |
-| Ganti 9 pos utama (88) dengan LYDIA (106) | **+Rp 18,0 jt** |
-| Buffer 17,2 dipakai untuk menutup kenaikan | **buffer → Rp 0** |
-| Masih kurang | −Rp 1,5 jt |
-| Potong Transport (2,0 → 1,2) karena hias mobil sudah termasuk | −Rp 0,8 jt |
-| **Sisa kurang** | **−Rp 0,7 jt** |
+| Langkah                                                       |              Efek |
+| ------------------------------------------------------------- | ----------------: |
+| Baseline: pos utama 88 + pos tambahan 34,3 + buffer 17,2      |       Rp 138,0 jt |
+| Ganti 9 pos utama (88) dengan LYDIA (106)                     |   **+Rp 18,0 jt** |
+| Buffer 17,2 dipakai untuk menutup kenaikan                    | **buffer → Rp 0** |
+| Masih kurang                                                  |        −Rp 1,5 jt |
+| Potong Transport (2,0 → 1,2) karena hias mobil sudah termasuk |        −Rp 0,8 jt |
+| **Sisa kurang**                                               |    **−Rp 0,7 jt** |
 
 > [!warning] Konsekuensi Skenario A
 > - **Buffer Rp 0 dan masih kurang Rp 0,7–1,5 jt.** Nggak ada dana kejut sama sekali.
@@ -141,6 +141,124 @@ Supaya semua pos masuk **dan** masih ada buffer, harga LYDIA harus turun ke:
 > Minta **Rp 88–92 jt** untuk isi yang sama. Itu setara alokasi baseline 9 pos (Rp 88 jt) — jadi masuk akal sebagai titik tawar: "paket Bapak/Ibu isinya sama dengan budget yang kami alokasikan Rp 88 jt, bisa ketemu di situ?"
 > Kalau jawabannya mentok di **Rp 96 jt**, masih muat asal **usher & photobooth termasuk** (sisa buffer Rp 0,95 jt).
 
+## 🅳🅴 Skenario dengan tambahan pax — rumus vendor (tamu × 2 × 1,2)
+
+> [!info] Dasar
+> Pihak **Zhalova** memakai rumus: **pax = jumlah tamu × 2, lalu + 20% dari hasil itu** (kebiasaan lapangan mereka, bukan dari baseline kita).
+> Konsekuensinya: LYDIA hanya menanggung 600 pax, sisanya dibayar per pax dengan rate **Rp 48.000/pax**.
+> Catatan: tamu di sini = **kepala** (bukan undangan). Lihat diskusi di [[Katering]] — ×2 lazimnya konversi undangan → orang, +20% adalah buffer vendor.
+
+| | Tamu 300 | Tamu 350 |
+|---|---:|---:|
+| Tamu (kepala) | 300 | 350 |
+| Rumus vendor: ×2 | 600 | 700 |
+| +20% dari hasil ×2 | **720 pax** | **840 pax** |
+| Kapasitas LYDIA | 600 | 600 |
+| **Gap pax** | **120** | **240** |
+| Rate tambahan | Rp 48.000/pax | Rp 48.000/pax |
+| **Additional** | **Rp 5.760.000** | **Rp 11.520.000** |
+| LYDIA + additional | Rp 111.760.000 | Rp 117.520.000 |
+| Efektif per pax (paket saja) | ±Rp 155.200 | ±Rp 139.900 |
+
+### D. Skenario D — tamu **300**, order **720 pax**
+
+| Blok | Jumlah |
+|---|---:|
+| Zhalova One Stop LYDIA (600 pax) | Rp 106.000.000 |
+| Additional pax 120 × Rp 48.000 | Rp 5.760.000 |
+| Pos tambahan (10–20, souvenir 300 pax = Rp 3 jt) | Rp 32.800.000 |
+| Pos di luar baseline (MCU 3 · prenup 3,5 · prewedding 5 · crew 1,05) | Rp 12.550.000 |
+| **TOTAL** | **Rp 157.110.000** |
+| Plafon | Rp 138.000.000 |
+| **Kurang** | 🔴 **Rp 19.110.000** |
+| Buffer | **Rp 0** (minus) |
+| Efektif per pax (720 pax) | ±Rp 218.200 |
+
+Kalau **usher (3) + photobooth (2) sudah termasuk** dan transport dipotong Rp 0,8 jt (hias mobil sudah dapat):
+**Rp 151,31 jt** → kurang **Rp 13,31 jt**.
+
+### E. Skenario E — tamu **350**, order **840 pax**
+
+| Blok | Jumlah |
+|---|---:|
+| Zhalova One Stop LYDIA (600 pax) | Rp 106.000.000 |
+| Additional pax 240 × Rp 48.000 | Rp 11.520.000 |
+| Pos tambahan (10–20, souvenir 350 pax = Rp 3,5 jt) | Rp 33.300.000 |
+| Pos di luar baseline | Rp 12.550.000 |
+| **TOTAL** | **Rp 163.370.000** |
+| Plafon | Rp 138.000.000 |
+| **Kurang** | 🔴 **Rp 25.370.000** |
+| Harus diusahakan (dari Rp 97 jt) | **Rp 66.370.000** → ±Rp 10,2 jt/bln |
+
+Kalau **usher + photobooth termasuk** & transport dipotong: **Rp 157,57 jt** → kurang **Rp 19,57 jt**.
+Kalau **souvenir dihitung per keluarga** (200 pcs × Rp 10 rb = Rp 2 jt, −Rp 1,5 jt): **Rp 161,87 jt** → kurang **Rp 23,87 jt**.
+
+### Perbandingan cepat
+
+| | Tanpa tambahan pax (Skenario B) | D — 300 tamu / 720 pax | E — 350 tamu / 840 pax |
+|---|---:|---:|---:|
+| Paket + additional | Rp 106,0 jt | Rp 111,76 jt | Rp 117,52 jt |
+| **Total** (souvenir dikoreksi) | Rp 150,55 jt | **Rp 157,11 jt** | **Rp 163,37 jt** |
+| **Kurang dari Rp 138 jt** | 🔴 Rp 12,55 jt | 🔴 **Rp 19,11 jt** | 🔴 **Rp 25,37 jt** |
+| Dana yang harus diusahakan | Rp 53,55 jt | **Rp 60,11 jt** | **Rp 66,37 jt** |
+| Cicilan / bulan (sampai 3 Jul 2027, ±6,5 bln) | ±Rp 8,2 jt | **±Rp 9,2 jt** | **±Rp 10,2 jt** |
+
+> [!warning] Yang perlu disadari
+> - **×2 pada 300 tamu = 600 pax = persis kapasitas LYDIA.** Jadi tambahan 120 pax itu **100% bagian "+20%"** — buffer vendor, bukan kebutuhan tamu.
+> - Rp 5,76 jt untuk 120 porsi cadangan (Skenario D) / Rp 11,52 jt untuk 240 porsi (E). Itu **cadangan makanan**, bukan tambahan tamu.
+> - **Tumpang tindih dengan keputusan #15** (catering 600 porsi): 600 porsi itu sudah dari asumsi 300 undangan × 2. Kalau sekarang ditambah 20% lagi → 720. Wajar dibilang dobel buffer; tanyakan ke Zhalova apakah 600 pax bisa dipakai untuk 300 tamu saja tanpa tambahan.
+> - Kalau 300 → 720 pax, hadir realistis ±270–300 orang: artinya **±420–450 porsi tidak tersentuh**. Tanya kebijakan sisa porsi (boleh jadi nasi box / revisi H-3?).
+> - Rate tambahan **Rp 48 rb/pax di bawah asumsi baseline Rp 50 rb** → harga tambahan pax-nya sendiri tidak mahal; yang membengkakkan total adalah **premium paket Rp 18 jt** + 4 pos di luar baseline.
+
+---
+
+## 🅵 Skenario F — 350 tamu / 840 pax, pos dipangkas, souvenir dikoreksi *(terbaru, 27 Des 2026)*
+
+> [!note] Skenario A–C di atas masih memakai basis souvenir lama (450 pax × Rp 10 rb = Rp 4,5 jt). Basis itu dikoreksi 27 Des 2026 → **300 pax × Rp 10 rb = Rp 3 jt** untuk skenario 300 tamu, **350 pax = Rp 3,5 jt** untuk skenario 350 tamu ([[Log-Keputusan]] #16), karena 450 pax mustahil untuk target 300 kepala. Skenario **D dan E sudah dikoreksi**; F memakai basis koreksi.
+
+Dasar: LYDIA 600 pax (Rp 106 jt) + rumus vendor tamu ×2 ×1,2 → **350 tamu = 840 pax**, gap 240 pax × Rp 48.000 = **Rp 11.520.000**.
+
+| Blok | Isi | Jumlah |
+|---|---|---:|
+| 1 | Zhalova LYDIA (600 pax) | Rp 106.000.000 |
+| 1 | Tambahan pax 240 × Rp 48.000 | Rp 11.520.000 |
+| 2 | Mahar uang tunai (gabungan: mahar 7 + seserahan 5 + alat salat 0,5 + photobooth 2 + prewedding 5) | Rp 19.500.000 |
+| 3 | Administrasi / dokumen | Rp 1.000.000 |
+| 3 | Cincin nikah sepasang | Rp 5.000.000 |
+| 3 | Engagement ring | Rp 4.000.000 |
+| 3 | Souvenir — 350 pax × Rp 10.000 | Rp 3.500.000 |
+| 3 | Usher — 4 sepupu × amplop Rp 150.000 | Rp 600.000 |
+| 4 | Medical check-up (2 org) | Rp 3.000.000 |
+| | **TOTAL** | **Rp 154.120.000** |
+| | Plafon | Rp 138.000.000 |
+| | **Kurang** | 🔴 **Rp 16.120.000** |
+| | Dana terkumpul | Rp 97.000.000 |
+| | **Harus diusahakan** | **Rp 57.120.000** → ±Rp 8,79 jt/bln |
+
+**Yang sudah dihapus dari E:** transportasi/logistik (2 jt) · perjanjian pranikah (3,5 jt) · konsumsi crew (1,05 jt) · undangan digital (0,3 jt → kantong pribadi) · usher crew (3 jt → sepupu 0,6 jt) · seserahan/alat salat/photobooth/prewedding (→ mahar) · hias mobil (bonus paket, tidak dipakai).
+
+### Varian
+
+| Varian | Total | vs plafon 138 jt | Per bulan |
+|---|---:|---:|---:|
+| **F dasar** | Rp 154.120.000 | 🔴 −Rp 16.120.000 | 8,79 jt |
+| Souvenir per keluarga (200 pcs × 10 rb, −1,5) | Rp 152.620.000 | 🔴 −Rp 14.620.000 | 8,56 jt |
+| Mahar balik ke Rp 7 jt (−12,5) | Rp 141.620.000 | 🔴 −Rp 3.620.000 | 6,86 jt |
+| Mahar 7 jt + souvenir per keluarga | Rp 140.120.000 | 🔴 −Rp 2.120.000 | 6,63 jt |
+| + MCU ditekan ke Rp 0,5 jt (−2,5) | **Rp 137.620.000** | ✅ **+Rp 380.000** | 6,25 jt |
+| + administrasi 0,5 jt & cincin 3,5 jt (−2,0) | Rp 135.620.000 | ✅ +Rp 2.380.000 | 5,94 jt |
+| LYDIA nego ke Rp 88 jt (−18, mahar tetap 19,5) | Rp 136.120.000 | ✅ +Rp 1.880.000 | 6,02 jt |
+
+### Supaya muat di Rp 138 jt
+
+| Jalur | Angka |
+|---|---|
+| Harga LYDIA harus ≤ | **Rp 89,88 jt** (dari Rp 106 jt) — kalau pos lain tetap seperti F |
+| Atau mahar balik Rp 7 jt + souvenir per keluarga + MCU 0,5 jt | muat, buffer +Rp 0,38 jt |
+| Atau mahar 7 jt + LYDIA nego ke Rp 96 jt | muat, buffer +Rp 6,38 jt |
+
+---
+
 ## 🔍 Yang masih perlu dikonfirmasi ke Zhalova
 
 - [ ] **Harga untuk 300 pax** — paket LYDIA bisa di-skala atau harus paket lain?
@@ -163,11 +281,13 @@ Supaya semua pos masuk **dan** masih ada buffer, harga LYDIA harus turun ke:
 2. Kalau mentok **Rp 96 jt**: jalan asal **usher & photobooth termasuk paket** (buffer Rp 0,95 jt).
 3. Kalau harga tetap **Rp 106 jt** → **Skenario A**: kurang Rp 1,5 jt & buffer Rp 0. Itu baru aman kalau usher + photobooth memang termasuk (buffer jadi ~Rp 3,5 jt).
 4. **Jangan ambil Skenario B** tanpa menutup Rp 14,05 jt.
+5. Kalau rumus vendor (×2 ×1,2) diterima apa adanya → **Skenario D** (300 tamu, 720 pax) kurang **Rp 20,61 jt**; **Skenario E** (350 tamu, 840 pax) kurang **Rp 26,37 jt**. Keduanya butuh plafon naik ke **Rp 158,6–164,4 jt** (cicilan ±Rp 9,5–10,4 jt/bulan) atau tambahan pax dinego turun/hapus.
 
 ---
 
 ## 🔗 Terkait
 
+- [[Skenario-F-Zhalova-350-Tamu-2026-12-28]] — **note skenario final** (F, 350 tamu / 840 pax) — versi lengkap & mandiri
 - [[Zhalova - One Stop Wedding 2027]] — isi lengkap paket & harga
 - [[Budget]] · [[Budget-Awal-Sebelum-Pilih-Vendor]] — plafon & pos
 - [[Katering]] — pertanyaan porsi 300 vs 600

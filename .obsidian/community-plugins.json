@@ -3,5 +3,6 @@
   "calendar",
   "obsidian-tasks-plugin",
   "templater-obsidian",
-  "obsidian-kanban"
+  "obsidian-kanban",
+  "obsidian-git"
 ]

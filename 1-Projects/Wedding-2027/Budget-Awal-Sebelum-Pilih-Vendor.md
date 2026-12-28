@@ -17,26 +17,26 @@ currency: IDR
 |---|---:|
 | Total anggaran | **Rp138.000.000** |
 | Total pos utama | Rp88.000.000 |
-| Total pos tambahan | Rp34.300.000 |
-| Buffer / dana cadangan | Rp15.700.000 |
+| Total pos tambahan | Rp32.800.000 |
+| Buffer / dana cadangan | Rp17.200.000 |
 | **Total keseluruhan** | **Rp138.000.000** |
 
 Target saat ini sekitar **300 undangan**, mencakup keluarga besar, keluarga inti, dan teman. Jumlah undangan tidak sama dengan jumlah tamu yang hadir.
 
 ## 1. Pos utama
 
-| No. | Kebutuhan | Alokasi |
-|---:|---|---:|
-| 1 | Venue / gedung | Rp14.000.000 |
-| 2 | Dekorasi | Rp16.000.000 |
-| 3 | Catering | Rp30.000.000 |
-| 4 | MUA | Rp5.000.000 |
-| 5 | Busana pengantin dan keluarga | Rp7.000.000 |
-| 6 | Entertainment | Rp2.500.000 |
-| 7 | Dokumentasi | Rp7.000.000 |
-| 8 | MC | Rp1.500.000 |
-| 9 | Wedding Organizer (WO) | Rp5.000.000 |
-|  | **Subtotal pos utama** | **Rp88.000.000** |
+| No. | Kebutuhan                     |          Alokasi |
+| --: | ----------------------------- | ---------------: |
+|   1 | Venue / gedung                |     Rp14.000.000 |
+|   2 | Dekorasi                      |     Rp16.000.000 |
+|   3 | Catering                      |     Rp30.000.000 |
+|   4 | MUA                           |      Rp5.000.000 |
+|   5 | Busana pengantin dan keluarga |      Rp7.000.000 |
+|   6 | Entertainment                 |      Rp2.500.000 |
+|   7 | Dokumentasi                   |      Rp7.000.000 |
+|   8 | MC                            |      Rp1.500.000 |
+|   9 | Wedding Organizer (WO)        |      Rp5.000.000 |
+|     | **Subtotal pos utama**        | **Rp88.000.000** |
 
 ## 2. Pos tambahan
 
@@ -48,12 +48,12 @@ Target saat ini sekitar **300 undangan**, mencakup keluarga besar, keluarga inti
 | 13 | Mahar uang tunai | Rp7.000.000 | Anggaran mahar uang |
 | 14 | Seperangkat alat salat | Rp500.000 | Komponen mahar/kelengkapan akad |
 | 15 | Seserahan | Rp5.000.000 | Alokasi sementara |
-| 16 | Souvenir | Rp4.500.000 | Asumsi **450 pax × Rp10.000** — souvenir dihitung per tamu hadir (perkiraan hadir), bukan per undangan |
+| 16 | Souvenir | Rp3.000.000 | Asumsi **300 pax × Rp10.000** — per tamu (300 kepala). *Dikoreksi 27 Des 2026 dari 450 pax; angka 450 tidak konsisten dengan definisi 300 kepala — lihat [[Log-Keputusan]] #16* |
 | 17 | Undangan digital | Rp300.000 | Tidak menganggarkan undangan cetak |
 | 18 | Transportasi / logistik | Rp2.000.000 | Alokasi sementara |
 | 19 | Photobooth | Rp2.000.000 | Pos terpisah |
 | 20 | Usher | Rp3.000.000 | Asumsi sekitar 4 orang; cek apakah sudah termasuk paket WO |
-|  | **Subtotal pos tambahan** | **Rp34.300.000** | |
+|  | **Subtotal pos tambahan** | **Rp32.800.000** | |
 
 ## 3. Catering — asumsi sementara
 
@@ -75,10 +75,10 @@ Catatan:
 | Keterangan | Anggaran |
 |---|---:|
 | Total anggaran | Rp138.000.000 |
-| Total pos utama dan tambahan | Rp122.300.000 |
-| **Buffer** | **Rp15.700.000** |
+| Total pos utama dan tambahan | Rp120.800.000 |
+| **Buffer** | **Rp17.200.000** |
 
-Buffer sekitar **11,4% dari total anggaran** (turun dari 12,5% karena souvenir dinaikkan ke 450 pax). Dana ini disiapkan untuk mengantisipasi selisih penawaran vendor, perubahan jumlah porsi, pajak atau biaya layanan yang belum tercakup, kebutuhan teknis, overtime, dan kebutuhan tak terduga. Buffer bukan target belanja yang harus dihabiskan.
+Buffer sekitar **12,5% dari total anggaran**. Souvenir dikoreksi 27 Des 2026 dari 450 pax → 300 pax ([[Log-Keputusan]] #16). Dana ini disiapkan untuk mengantisipasi selisih penawaran vendor, perubahan jumlah porsi, pajak atau biaya layanan yang belum tercakup, kebutuhan teknis, overtime, dan kebutuhan tak terduga. Buffer bukan target belanja yang harus dihabiskan.
 
 ## 5. Di luar anggaran ini
 

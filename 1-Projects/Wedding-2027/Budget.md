@@ -39,7 +39,7 @@ Struktur mengikuti baseline. Tiga blok: **pos utama**, **pos tambahan**, **buffe
 | 9 | Wedding Organizer (WO) | Rp 5.000.000 | |
 | | **Subtotal pos utama** | **Rp 88.000.000** | |
 
-### Pos tambahan — Rp 34.300.000
+### Pos tambahan — Rp 32.800.000
 
 | No | Kebutuhan | Alokasi | Catatan |
 |---:|---|---:|---|
@@ -49,12 +49,12 @@ Struktur mengikuti baseline. Tiga blok: **pos utama**, **pos tambahan**, **buffe
 | 13 | Mahar uang tunai | Rp 7.000.000 | |
 | 14 | Seperangkat alat salat | Rp 500.000 | komponen mahar/kelengkapan akad |
 | 15 | Seserahan | Rp 5.000.000 | |
-| 16 | Souvenir | **Rp 4.500.000** | **450 pax × Rp 10.000** — per tamu hadir, bukan per undangan |
+| 16 | Souvenir | **Rp 3.000.000** | **300 pax × Rp 10.000** — per tamu (300 kepala). *Dikoreksi 27 Des 2026 dari 450 pax — lihat [[Log-Keputusan]] #16* |
 | 17 | Undangan digital | Rp 300.000 | tidak menganggarkan undangan cetak |
 | 18 | Transportasi / logistik | Rp 2.000.000 | |
 | 19 | **Photobooth** | **Rp 2.000.000** | pos terpisah |
 | 20 | Usher | Rp 3.000.000 | ±4 orang; cek apakah sudah termasuk paket WO |
-| | **Subtotal pos tambahan** | **Rp 34.300.000** | |
+| | **Subtotal pos tambahan** | **Rp 32.800.000** | |
 
 ### Pos yang belum ada di baseline — Rp 12.550.000
 
@@ -73,15 +73,15 @@ Empat pos ini tetap dibutuhkan, tapi **tidak tercantum** di baseline (baseline h
 | Blok | Jumlah | Catatan |
 |---|---:|---|
 | Pos utama | Rp 88.000.000 | |
-| Pos tambahan | Rp 34.300.000 | |
+| Pos tambahan | Rp 32.800.000 | |
 | Pos penyesuaian | Rp 12.550.000 | dipotong dari buffer |
-| Buffer setelah penyesuaian | **Rp 3.150.000** | dari Rp 17.200.000 |
+| Buffer setelah penyesuaian | **Rp 4.650.000** | dari Rp 17.200.000 |
 | **TOTAL** | **Rp 138.000.000** | |
 
-> [!tip] Kenapa buffer tinggal Rp 3,15 jt
+> [!tip] Kenapa buffer tinggal Rp 4,65 jt
 > Buffer di baseline Rp 17,2 jt (12,5% plafon) — cukup sehat. Tapi karena MCU + prenup + prewedding + konsumsi crew (Rp 12,55 jt) belum masuk, semuanya diambil dari situ.
-> Ditambah lagi **souvenir naik Rp 1,5 jt** (dari asumsi 300 ke **450 pax × Rp 10 rb**).
-> **Buffer Rp 3,15 jt sekarang tipis.** Fungsinya tinggal untuk selisih kecil (pajak, transport, overtime), bukan untuk menambal dekorasi.
+> Souvenir dikoreksi 27 Des 2026 dari 450 pax → **300 pax × Rp 10 rb = Rp 3 jt** ([[Log-Keputusan]] #16) → buffer balik **+Rp 1,5 jt**.
+> **Buffer Rp 4,65 jt masih tipis.** Fungsinya tinggal untuk selisih kecil (pajak, transport, overtime), bukan untuk menambal dekorasi.
 
 ---
 
@@ -97,7 +97,7 @@ Empat pos ini tetap dibutuhkan, tapi **tidak tercantum** di baseline (baseline h
 **Keputusannya: 600 porsi dipertahankan** — sebagai cadangan kalau tamu hadir lebih dari perkiraan. Artinya opsi hemat **Rp 15 jt ditutup**, kecuali nanti terbukti tamu benar-benar di bawah 300.
 
 > [!note] Konsekuensi menerima 600 porsi
-> - **Souvenir ikut 450 pax** × Rp 10 rb = **Rp 4,5 jt** (perkiraan hadir, bukan 300 dan bukan 600)
+> - **Souvenir 300 pax** × Rp 10 rb = **Rp 3,0 jt** (per tamu/kepala — dikoreksi dari 450 pax)
 > - Buffer tidak bisa ditambal dari sisa porsi — jadi semua selisih lain harus dari buffer atau potong pos
 > - Kalau ternyata hadir cuma ±280, sisa ~320 porsi adalah tanggungan (bisa di-negotiate jadi nasi box/H-3 revisi)
 
@@ -114,9 +114,9 @@ Selisih **+Rp 6 jt** — butuh buffer.
 
 | Skenario | Catering | Dekorasi | Buffer |
 |---|---:|---:|---:|
-| Baseline dijalankan apa adanya | 600 porsi | Rp 16 jt | **Rp 3,15 jt** |
-| Dekorasi naik ke harga pasar | 600 porsi | Rp 22 jt | **−Rp 2,85 jt** 🔴 |
-| Dekorasi 22 jt + usher masuk WO (−3) + photobooth termasuk paket (−2) | 600 porsi | Rp 22 jt | **+Rp 2,15 jt** ✅ |
+| Baseline dijalankan apa adanya | 600 porsi | Rp 16 jt | **Rp 4,65 jt** |
+| Dekorasi naik ke harga pasar | 600 porsi | Rp 22 jt | **−Rp 1,35 jt** 🔴 |
+| Dekorasi 22 jt + usher masuk WO (−3) + photobooth termasuk paket (−2) | 600 porsi | Rp 22 jt | **+Rp 3,65 jt** ✅ |
 
 > [!success] Kabar baiknya
 > Dengan plafon Rp 138 jt, **gap yang dulu bikin plafon Rp 120 jt tidak cukup sekarang tertutup** — dan itu sudah dengan **catering 600 porsi**.
@@ -135,7 +135,7 @@ Selisih **+Rp 6 jt** — butuh buffer.
 Yang **sudah masuk** tabel: **WO Rp 5 jt** (pos 9). WP belum.
 
 > [!warning] Kalau mau WP juga
-> Buffer tinggal **Rp 3,15 jt**. WP Rp 15–25 jt **tidak bisa** diambil dari situ — harus potong pos lain secara sadar (prewedding Rp 5 jt + seserahan Rp 5 jt + dekorasi) atau naikkan plafon lagi.
+> Buffer tinggal **Rp 4,65 jt**. WP Rp 15–25 jt **tidak bisa** diambil dari situ — harus potong pos lain secara sadar (prewedding Rp 5 jt + seserahan Rp 5 jt + dekorasi) atau naikkan plafon lagi.
 > Untuk acara 300 kepala dengan panitia keluarga yang ada, **WO saja sudah cukup** — WP paling berguna kalau kalian sibuk dan tidak mau urus vendor sendiri.
 
 > [!note] Usher & MC

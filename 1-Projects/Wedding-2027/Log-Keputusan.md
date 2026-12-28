@@ -36,7 +36,7 @@ status: 🔵 Aktif
 | 13 | 2026-12-12 | **Plafon Rp 120 jt dinyatakan sudah mencakup: cincin kawin sepasang + 1 cincin engagement + photobooth.** Cincin engagement **Rp 3 jt**, photobooth **Rp 2,25 jt** — total **Rp 5,25 jt**, dana diambil dari **buffer** (Rp 11,3 jt → **Rp 6,05 jt**). Total plafon **tidak berubah** | Ketiganya memang kebutuhan nyata tetapi belum pernah masuk tabel. Cincin kawin Rp 5 jt sudah ada; engagement ditambahkan agar tidak menabrak pos lain di menit terakhir. Photobooth diambil di harga acuan Zhalova (3 jam, cetak) dan **bisa dihapus** kalau paket all-in terpilih sudah termasuk. Konsekuensi yang disadari: buffer tinggal Rp 6,05 jt — **tidak cukup untuk WP maupun dua kejadian sekaligus** | Berdua | ✅ fix · 🔄 plafon & cincin engagement direvisi (#14) |
 | 14 | 2026-12-17 | **Plafon naik ke Rp 138.000.000.** Acuan resmi = [[Budget-Awal-Sebelum-Pilih-Vendor]] (baseline sebelum pilih vendor). Kekurangan dana jadi **Rp 41 jt** (dari Rp 97 jt terkumpul) → **±Rp 6,3 jt/bulan** sampai 3 Jul 2027. Engagement ring ikut baseline: **Rp 4 jt** (sebelumnya asumsi Rp 3 jt) | Plafon Rp 120 jt terbukti tidak cukup: dekorasi harga pasar Rp 22 jt vs alokasi Rp 7,56 jt, dan paket all-in termurah ([[Haddin Decoration - All In Package Gedung\|Haddin Ace]]) butuh total Rp 132,3 jt. Baseline Rp 138 jt menyelesaikan gap itu **asalkan** porsi catering dikonfirmasi 300 kepala (bukan 600). Catatan: plafon naik tidak menambah uang — target cicilan naik 2,3x | Berdua | ✅ fix |
 | 15 | 2026-12-17 | **Catering tetap 600 porsi** (Rp 30 jt @ Rp 50 rb) · **souvenir 450 pax** (Rp 4,5 jt) | Porsi 600 dipertahankan sebagai cadangan — meski [[Katering]] menyimpulkan 300 kepala = 280–300 porsi. Souvenir dihitung per tamu hadir (450), bukan per undangan (300) dan bukan 600. Konsekuensi: opsi hemat Rp 15 jt di catering ditutup; buffer baseline turun dari Rp 17,2 jt ke **Rp 15,7 jt** | Berdua | ✅ fix |
-| 16 | | | | | |
+| 16 | 2026-12-27 | **Koreksi basis souvenir: 300 pax × Rp 10 rb = Rp 3 jt** (dari 450 pax / Rp 4,5 jt) | 450 pax tidak konsisten dengan keputusan #4 (**300 = kepala/orang**, bukan undangan) — jumlah hadir mustahil 450 kalau targetnya 300 orang. Basis 450 tampaknya sisa model lama "300 undangan × 1,5". Efek: pos tambahan 34,3 → **32,8 jt**, buffer baseline 15,7 → **17,2 jt**, buffer setelah penyesuaian 3,15 → **4,65 jt**. Plafon tetap Rp 138 jt | Berdua | ✅ fix |
 
 **Status:** ✅ fix · 🔄 direvisi · 🤔 masih dibahas
 
@@ -54,6 +54,7 @@ Topik yang sering muncul berulang. Isi begitu sudah final, supaya bisa ditunjuk 
 | Ada WO atau tidak | | |
 | Kapan bayar DP venue & catering | **Setelah lamaran** (19–21 Jan 2027); Desember hanya soft hold tanpa DP | 2026-10-29 |
 | Uji weton / konsultasi sesepuh | **Tidak dipakai** — tanggal dipakai apa adanya, hanya catatan kalender | 2026-10-28 |
+| Souvenir | **300 pax × Rp 10.000 = Rp 3 jt** — per tamu/kepala; dikoreksi dari 450 pax (lihat #16) | 2026-12-27 |
 
 ## ❓ Pertanyaan Terbuka
 

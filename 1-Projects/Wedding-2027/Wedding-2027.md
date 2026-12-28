@@ -60,6 +60,8 @@ Isi ini dulu — semua file lain bergantung ke sini.
 | [[Timeline-Master]] | ⭐ **Checklist utama** — semua tugas per fase, ada deadline |
 | [[Budget]] | Plafon, alokasi per pos, jadwal bayar (1 halaman) |
 | [[Budget-Awal-Sebelum-Pilih-Vendor]] | **Baseline acuan** — disusun sebelum memilih vendor (17 Des 2026) |
+| [[Skenario-F-Zhalova-350-Tamu-2026-12-28]] | **Skenario final (v2026-12-28)**: Zhalova LYDIA + 350 tamu / 840 pax, pos dipangkas, mahar 19,5 jt — total Rp 154,12 jt |
+| [[Skenario-Zhalova-LYDIA]] | Skenario A–F, coverage paket LYDIA vs baseline, target nego |
 | [[Katering]] | Hitungan porsi: 300 kepala, no-show, biaya per pax |
 | [[Honeymoon]] | Dipisah dari budget, statusnya nanti |
 | [[Vendors]] | Database vendor + status DP + pelunasan |
