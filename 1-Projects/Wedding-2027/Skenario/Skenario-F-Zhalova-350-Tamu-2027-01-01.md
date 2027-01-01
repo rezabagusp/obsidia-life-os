@@ -19,6 +19,8 @@ perubahan: "Blok 2 mahar tetap Rp 19,5 jt — sudah termasuk cincin nikah & enga
 # 🅵 Skenario F — Zhalova LYDIA, 350 tamu / 840 pax · v2027-01-01
 
 > [!info] Versi ini vs v2026-12-28
+> [!note] Versi lebih baru: [[Skenario-F-Zhalova-350-Tamu-2027-01-01-rev2]] — rev.2 (1 Jan 2027): seserahan Rp 5 jt & undangan digital Rp 0,3 jt masuk kembali ke Blok 3 (+Rp 5,3 jt) → total **Rp 150,42 jt** (kurang Rp 12,42 jt). Catatan ini tetap menyimpan angka rev.1 (Rp 145,12 jt).
+
 > Versi sebelumnya: [[Skenario-F-Zhalova-350-Tamu-2026-12-28]] (total Rp 154,12 jt, cincin nikah + engagement ring masih di Blok 3 terpisah).
 >
 > | Yang berubah | v2026-12-28 | **v2027-01-01 (ini)** |
